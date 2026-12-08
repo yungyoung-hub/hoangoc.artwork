@@ -1,5 +1,5 @@
 /* ============ Tokens ============ */
-/* Theme: dark = black corridor / white lines, light = white corridor / black lines */
+/* Theme: dark = black corridor / white lines only */
 :root, :root[data-theme="dark"] {
   --bg: #050505;
   --bg-2: #0d0d0d;
@@ -16,23 +16,6 @@
   --frame: #0a0a0a;
   --mat: #f2f2f2;
   color-scheme: dark;
-}
-:root[data-theme="light"] {
-  --bg: #f2f2f0;
-  --bg-2: #e8e8e5;
-  --bg-3: #dcdcd8;
-  --text: #121212;
-  --cream: #000000;
-  --muted: #555555;
-  --dim: #6e6e6e;
-  --line: rgba(0, 0, 0, 0.12);
-  --line-2: rgba(0, 0, 0, 0.26);
-  --pill: rgba(255, 255, 255, 0.72);
-  --pill-hover: rgba(255, 255, 255, 0.95);
-  --on-solid: #ffffff;
-  --frame: #111111;
-  --mat: #ffffff;
-  color-scheme: light;
 }
 :root {
   --accent: #ff5a1f;

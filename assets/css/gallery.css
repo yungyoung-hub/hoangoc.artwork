@@ -17,9 +17,6 @@ body { touch-action: none; background: var(--bg); transition: background-color .
 .brand__name { font-family: var(--f-display); font-weight: 700; font-size: clamp(18px, 1.8vw, 24px); letter-spacing: -.02em; text-transform: uppercase; line-height: 1; }
 .brand__role { font-family: var(--f-mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .topbar__nav { display: flex; gap: 8px; align-items: center; }
-.i-sun { display: none; }
-[data-theme="light"] .i-moon { display: none; }
-[data-theme="light"] .i-sun { display: block; }
 
 /* ============ HUD (template-style title block) ============ */
 .hud {

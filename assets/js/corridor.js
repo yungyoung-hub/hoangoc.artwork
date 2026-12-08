@@ -22,9 +22,8 @@
   /* ================= Theme ================= */
   const THEME = {
     dark: { bg: new T.Color('#050505'), line: new T.Color('#e8e8e8') },
-    light: { bg: new T.Color('#f2f2f0'), line: new T.Color('#161616') }
   };
-  let theme = document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
+  const theme = 'dark';
 
   /* ================= Corridor path ================= */
   const W = 6, H = 4.5, CELL = 0.75;
@@ -1011,22 +1010,6 @@
   document.addEventListener('click', e => { if (e.target.closest('[data-profile]')) openProfile(); });
   indexPanel.addEventListener('click', e => { if (e.target === indexPanel || e.target.closest('[data-close-index]')) closeIndex(); });
 
-  /* ================= Theme toggle ================= */
-  const themeBtn = $('#themeBtn');
-  function applyTheme(t) {
-    theme = t;
-    document.documentElement.dataset.theme = t;
-    try { localStorage.setItem('theme', t); } catch (e) {}
-    const c = THEME[t];
-    scene.background.copy(c.bg); scene.fog.color.copy(c.bg);
-    gridMat.uniforms.uBg.value.copy(c.bg); gridMat.uniforms.uLine.value.copy(c.line);
-    cap.material.color.copy(c.bg);
-    portrait.setTheme(t);
-    wallpapers.forEach(m => m.uniforms.uBg.value.copy(c.bg));
-    themeBtn.setAttribute('aria-label', t === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
-  }
-  themeBtn.addEventListener('click', () => applyTheme(theme === 'dark' ? 'light' : 'dark'));
-  applyTheme(theme);
 
   /* ================= Input ================= */
   const busy = () => tween != null || performance.now() < lockUntil;

@@ -13,11 +13,6 @@
 
   document.title = `${p.title} — ${PR.name}`;
   document.documentElement.style.setProperty('--accent', p.accent || '#ff5a1f');
-  document.getElementById('themeBtn').addEventListener('click', () => {
-    const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-    document.documentElement.dataset.theme = t;
-    try { localStorage.setItem('theme', t); } catch (e) {}
-  });
   document.getElementById('backLink').href = 'index.html#' + i;
   const cl = document.getElementById('contactLink'); if (cl) cl.href = 'index.html#' + (N + 1);
 

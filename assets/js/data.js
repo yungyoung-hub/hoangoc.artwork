@@ -29,7 +29,7 @@ window.PROFILE = {
       groups: [
         { h: 'Creative & campaign design', items: ['Creative concepts & visual direction from brief', 'Key visual / main visual & campaign visual systems', 'Multi-touchpoint rollout & cross-platform adaptation', 'Banners (in-app / web), display & ad screens', 'Packaging, print & POSM', 'Event, exhibition & booth design (3D preview)'] },
         { h: 'Social design & content', items: ['Always-on content: Facebook, Instagram, LinkedIn', 'Posts, carousels, video covers & short-form visuals', 'Launch series & social design systems', 'Visual ideas from communication goals & cultural moments'] },
-        { h: 'AI-powered creative production', items: ['Prompt → generate → refine → final output', 'Concept & prompt development (Claude, ChatGPT, Gemini)', 'AI image generation & refinement (ChatGPT, Gemini, Firefly)', 'Short-form AI video (Higgsfield, Kling, Runway)'] },
+        { h: 'AI-powered creative production', items: ['Prompt → generate → refine → final output', 'Concept & prompt development (Claude, ChatGPT, Gemini)', 'AI image generation & refinement (ChatGPT, Gemini, Firefly)'] },
         { h: 'Motion, interactive & leadership', items: ['Motion design & ad adaptation to channel specs', 'Interactive / gamified ad flows & screen UI', 'Mentoring & design review', 'Cross-functional work with marketing, sales, copywriters, motion', 'Print vendors & event agencies'] }
       ]
     },
@@ -38,7 +38,7 @@ window.PROFILE = {
       groups: [{ h: '', items: ['Recruitment fanpage images & video', 'Employer branding content', 'Event collateral: brochures, banners, standees, catalogs, backdrops'] }]
     }
   ],
-  toolkit: ['Photoshop', 'Illustrator', 'InDesign', 'After Effects', 'Premiere Pro', 'Figma', 'Claude', 'ChatGPT', 'Gemini', 'Firefly', 'Higgsfield', 'Kling', 'Runway'],
+  toolkit: ['Photoshop', 'Illustrator', 'InDesign', 'After Effects', 'Premiere Pro', 'Figma', 'Claude', 'ChatGPT', 'Gemini', 'Firefly'],
   brands: ['Coca-Cola', 'Samsung', 'Grab', 'Garnier', 'Suntory TEA+', 'Vinhomes', 'CGV', 'Sacombank', 'Philips', 'Sprite', 'Yamaha', 'Geely', 'Vietravel', 'Vietnam Airlines', 'Acecook', 'NAPAS', 'Omnicom Media Group', 'NTT e-Asia', 'OMO']
 };
 
