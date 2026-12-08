@@ -413,8 +413,8 @@ window.PROFILE = {
       ],
       gallery: [
         { title: 'On device', layout: 'phones', items: [
-          ['Sprite.mp4', 'Sprite'], ['Coke_Bàn ăn vượt thời gian.mp4', 'Coca-Cola'], ['Samsung_Galaxy Fold 5.mp4', 'Samsung'], ['CGV_Liên minh siêu thú.mp4', 'CGV'],
-          ['vinhomes_ĐÔ THỊ BIỂN_6.mp4', 'Vinhomes'], ['EX2_2.mp4', 'Geely EX2'], ['MIK cityon_1.mp4', 'MIK Group'], ['doc_2026-11-04_22-20-02.mp4', 'Grab']
+          ['Coke_Bàn ăn vượt thời gian.mp4', 'Coca-Cola'], ['Samsung_Galaxy Fold 5.mp4', 'Samsung'], ['CGV_Liên minh siêu thú.mp4', 'CGV'],
+          ['EX2_2.mp4', 'Geely EX2'], ['MIK cityon_1.mp4', 'MIK Group']
         ].map(([n, c]) => ({ type: 'phone', src: F(MOT, n), fit: 'portal', ratio: 600 / 860, caption: c })) },
         { title: 'All motion ads', layout: 'motion', items: motionFiles.map(p => ({ type: 'frame', src: p, ratio: motionRatio(p) })) }
       ]
