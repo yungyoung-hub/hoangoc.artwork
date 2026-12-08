@@ -6,7 +6,8 @@
 
 window.PROFILE = {
   name: 'Hoàng Hoa Ngọc',
-  role: 'Graphic Designer',
+  role: 'Creative Graphic Designer',
+  since: 'Since 2021',
   location: 'Hanoi, Vietnam',
   email: 'ngochn271099@gmail.com',
   phone: '0934 238 188',
@@ -14,14 +15,9 @@ window.PROFILE = {
   portrait: '1.info/86d5c36b-0e76-459d-a7f4-4ebdddc5edf9.png',
   intro: 'Nine rooms, one way of working: read the brief, find the one message that matters, then build a system that carries it to every touchpoint.',
   // shown when the portrait is clicked (from the intro site)
-  headline: 'Graphic Designer · Brand Systems, Campaign & Motion',
-  bio: 'Hi, I’m Ngọc, a graphic designer who takes one idea from brief to every touchpoint: key visuals, interactive ads, motion, events and packaging for brands.',
+  headline: 'Creative Graphic Designer · Since 2021 · Brand Systems, Campaign & Motion',
+  bio: 'Hi, I’m Ngọc, a creative graphic designer who takes one idea from brief to every touchpoint: key visuals, interactive ads, motion, events and packaging for brands.',
   status: 'Open to full-time Senior Graphic Designer roles',
-  stats: [
-    { n: '5+', t: 'years of brand, campaign & motion design' },
-    { n: '100+', t: 'ad projects delivered for advertisers' },
-    { n: '25+', t: 'brands, from FMCG and banking to real estate' }
-  ],
   experience: [
     {
       company: 'AWING Technologies and Media', dates: '03/2022 — Now', role: 'Graphic & Motion Designer', tag: 'Senior-level scope',

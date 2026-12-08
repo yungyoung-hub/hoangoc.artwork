@@ -729,7 +729,7 @@
     if (i === 0) return `
       <p class="hud__count"><b>00</b> / ${pad(N)}</p>
       <h1 class="hud__title hud__title--name">${esc(PR.name)}</h1>
-      <p class="hud__meta"><i style="background:var(--text)"></i>${esc(PR.role)} · ${esc(PR.location)}</p>
+      <p class="hud__meta"><i style="background:var(--text)"></i>${esc(PR.role)} · ${esc(PR.since)} · ${esc(PR.location)}</p>
       <p class="hud__lead">${esc(PR.intro)}</p>
       <div class="hud__actions"><button class="btn btn--solid" type="button" data-go="1">Begin the walk ${ICON.arrow}</button><button class="btn" type="button" data-profile>About me</button></div>`;
     if (i === LAST) return '';
@@ -974,7 +974,6 @@
     <h2 class="pf__name" id="pfName">${esc(PR.name)}</h2>
     <p class="pf__head">${esc(PR.headline || PR.role)}</p>
     <p class="pf__bio">${esc(PR.bio || PR.intro)}</p>
-    <div class="pf__stats">${(PR.stats || []).map(x => `<div><b>${esc(x.n)}</b><span>${esc(x.t)}</span></div>`).join('')}</div>
     <section class="pf__sec"><h3>Experience <span>Where I’ve worked</span></h3>
       ${(PR.experience || []).map(j => `
         <div class="pf__job">
