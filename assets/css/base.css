@@ -1,0 +1,180 @@
+/* ============ Tokens ============ */
+/* Theme: dark = black corridor / white lines, light = white corridor / black lines */
+:root, :root[data-theme="dark"] {
+  --bg: #050505;
+  --bg-2: #0d0d0d;
+  --bg-3: #161616;
+  --text: #f1f1f1;
+  --cream: #ffffff;
+  --muted: #a3a3a3;
+  --dim: #7a7a7a;
+  --line: rgba(255, 255, 255, 0.12);
+  --line-2: rgba(255, 255, 255, 0.26);
+  --pill: rgba(28, 28, 28, 0.72);
+  --pill-hover: rgba(48, 48, 48, 0.85);
+  --on-solid: #050505;
+  --frame: #0a0a0a;
+  --mat: #f2f2f2;
+  color-scheme: dark;
+}
+:root[data-theme="light"] {
+  --bg: #f2f2f0;
+  --bg-2: #e8e8e5;
+  --bg-3: #dcdcd8;
+  --text: #121212;
+  --cream: #000000;
+  --muted: #555555;
+  --dim: #6e6e6e;
+  --line: rgba(0, 0, 0, 0.12);
+  --line-2: rgba(0, 0, 0, 0.26);
+  --pill: rgba(255, 255, 255, 0.72);
+  --pill-hover: rgba(255, 255, 255, 0.95);
+  --on-solid: #ffffff;
+  --frame: #111111;
+  --mat: #ffffff;
+  color-scheme: light;
+}
+:root {
+  --accent: #ff5a1f;
+  --amber: var(--accent);
+  --amber-hi: var(--accent);
+  /* Sora / Azeret Mono have no Vietnamese glyphs: accented letters fall back to Lexend / Space Mono */
+  --f-display: 'Sora', 'Lexend', system-ui, sans-serif;
+  --f-body: 'Sora', 'Lexend', system-ui, sans-serif;
+  --f-mono: 'Azeret Mono', 'Space Mono', ui-monospace, monospace;
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --ease-io: cubic-bezier(.65, 0, .35, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--f-body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+img, video { display: block; max-width: 100%; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; border-radius: 4px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: fixed; left: 16px; top: -60px; z-index: 100; background: var(--cream); color: var(--bg); padding: 10px 14px; border-radius: 6px; text-decoration: none; }
+.skip:focus { top: 16px; }
+.skip { background: var(--cream); color: var(--on-solid); }
+
+.mono { font-family: var(--f-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+.eyebrow { font-family: var(--f-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.eyebrow b { color: var(--text); font-weight: 600; }
+
+/* ============ Buttons ============ */
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 44px; padding: 0 18px;
+  border-radius: 999px; border: 0;
+  background: var(--pill); color: var(--text);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  font-family: var(--f-display); font-size: 15px; font-weight: 600; letter-spacing: -.01em;
+  text-decoration: none; cursor: pointer;
+  transition: background-color .25s, color .25s, transform .25s var(--ease-out);
+}
+.btn:hover { background: var(--pill-hover); }
+.btn:active { transform: scale(.97); }
+.btn sup { font-family: var(--f-mono); font-size: 10px; font-weight: 400; color: var(--muted); margin-left: -2px; }
+.btn--solid { background: var(--cream); color: var(--on-solid); }
+.btn--solid:hover { background: var(--cream); opacity: .85; }
+.btn--line { background: transparent; box-shadow: inset 0 0 0 1px var(--line-2); backdrop-filter: none; }
+.btn--line:hover { background: var(--pill); }
+.btn svg { width: 16px; height: 16px; flex: none; }
+.icon-btn {
+  width: 44px; height: 44px; display: inline-grid; place-items: center;
+  border-radius: 50%; border: 0; background: var(--pill); color: var(--text);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  cursor: pointer; transition: background-color .25s;
+}
+.icon-btn:hover { background: var(--pill-hover); }
+.icon-btn svg { width: 18px; height: 18px; }
+
+/* ============ Devices ============ */
+.dev { position: relative; }
+.dev video, .dev img { width: 100%; }
+.cover { width: 100%; height: 100%; object-fit: cover; }
+
+/* Phone */
+.dev-phone { width: 100%; }
+.dev-phone__body {
+  position: relative; padding: 3.6%;
+  background: linear-gradient(145deg, #3a3631, #121110 45%, #2a2723);
+  border-radius: 15% / 7%;
+  box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.12), inset 0 0 0 4px #050505, 0 30px 60px -20px rgba(0,0,0,.8);
+}
+.dev-phone__screen {
+  position: relative; aspect-ratio: 390 / 844; overflow: hidden;
+  border-radius: 12% / 5.6%; background: #000;
+}
+.dev-phone__screen > .cover { position: absolute; inset: 0; }
+.dev-phone__island {
+  position: absolute; top: 4.6%; left: 50%; transform: translateX(-50%);
+  width: 24%; height: 2.4%; border-radius: 99px; background: #000; z-index: 3;
+}
+
+/* Wi-Fi portal page inside phone (for display ads) */
+.portal { position: absolute; inset: 0; display: flex; flex-direction: column; background: #f4f4f2; color: #222; font-family: var(--f-body); }
+.portal__status { display: flex; justify-content: space-between; align-items: center; padding: 4.5% 9% 0; height: 7%; font-size: clamp(5px, 3.4cqw, 13px); font-weight: 600; }
+.portal__icons { display: flex; gap: 3px; } .portal__icons i { width: 4px; height: 4px; background: #222; border-radius: 1px; }
+.portal__head { display: flex; justify-content: space-between; align-items: baseline; padding: 2% 6%; font-size: clamp(5px, 3.2cqw, 12px); }
+.portal__head b { color: #e3262f; letter-spacing: .08em; }
+.portal__head span { color: #777; }
+.portal__ad { width: 100%; overflow: hidden; background: #ddd; }
+.portal__ad > * { width: 100%; height: 100%; object-fit: cover; }
+.portal__cta { margin: 5% 6% 0; padding: 3.2% 0; border-radius: 999px; background: #e3262f; color: #fff; text-align: center; font-weight: 600; font-size: clamp(5px, 3.4cqw, 13px); }
+.portal__foot { margin-top: auto; padding: 0 6% 6%; color: #999; font-size: clamp(4px, 2.6cqw, 10px); text-align: center; }
+.dev-phone__screen { container-type: inline-size; }
+
+/* Auto-scrolling long screenshot */
+.scroll-shot { position: absolute; inset: 0; overflow: hidden; }
+.scroll-shot > img, .scroll-shot > video { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0%; animation: shot-scroll 14s var(--ease-io) infinite alternate; }
+.scroll-shot--slow > img { animation-duration: 22s; }
+@keyframes shot-scroll { 0%, 8% { object-position: 50% 0%; } 92%, 100% { object-position: 50% 100%; } }
+
+/* Desktop monitor */
+.dev-desktop { width: 100%; }
+.dev-desktop__screen { background: #0d0d0d; padding: 1.4%; border-radius: 1.6% / 2.6%; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.1), 0 30px 60px -24px rgba(0,0,0,.85); }
+.browser-bar { position: relative; display: flex; align-items: center; gap: .9cqw; aspect-ratio: 30 / 1; padding: 0 1.4cqw; background: #1e1e1e; border-radius: 4px 4px 0 0; }
+.browser-bar i { width: 1.1cqw; height: 1.1cqw; border-radius: 50%; }
+.browser-bar i:nth-child(1) { background: #ff5f57; } .browser-bar i:nth-child(2) { background: #febc2e; } .browser-bar i:nth-child(3) { background: #28c840; }
+.browser-bar span { position: absolute; left: 33%; width: 34%; height: 62%; display: grid; place-items: center; border-radius: 99px; background: #2c2c2c; color: #8a8a8a; font: 500 1.1cqw/1 var(--f-mono); }
+.dev-desktop__screen { container-type: inline-size; }
+.dev-desktop__view { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #000; }
+.dev-desktop__view > .cover { position: absolute; inset: 0; }
+.dev-desktop__neck { width: 16%; height: 0; padding-bottom: 7%; margin: 0 auto; background: linear-gradient(90deg, #8e8a85, #cfcac3 50%, #8e8a85); clip-path: polygon(12% 0, 88% 0, 100% 100%, 0 100%); }
+.dev-desktop__foot { width: 30%; height: 0; padding-bottom: 1.2%; margin: 0 auto; border-radius: 0 0 8px 8px; background: #b7b2ab; }
+
+/* TV / kiosk screen */
+.dev-screen__panel { position: relative; overflow: hidden; background: #000; border: 10px solid #0b0b0b; border-radius: 6px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.08), 0 30px 60px -24px rgba(0,0,0,.85); }
+.dev-screen__panel > .cover { position: absolute; inset: 0; }
+.dev-screen__stand { width: 4%; height: 26px; margin: 0 auto; background: #1a1a1a; }
+
+/* Gallery art frame */
+.art-frame { padding: 2.2%; background: var(--frame); box-shadow: inset 0 0 0 1px rgba(255,255,255,.06), 0 30px 60px -22px rgba(0,0,0,.85); }
+.art-frame__mat { padding: 5%; background: var(--mat); box-shadow: inset 0 2px 6px rgba(0,0,0,.25); }
+.art-frame__media { position: relative; overflow: hidden; background: #111; }
+.art-frame__media > .cover { position: absolute; inset: 0; }
+.art-frame--bare .art-frame__mat { padding: 0; }
+
+/* Touch indicators */
+.touch-layer { position: absolute; inset: 0; pointer-events: none; z-index: 4; }
+.tap {
+  position: absolute; width: 15%; aspect-ratio: 1; border-radius: 50%; opacity: 0;
+  background: radial-gradient(circle, rgba(255,255,255,.75) 0 28%, rgba(255,255,255,.25) 30% 60%, transparent 62%);
+  box-shadow: 0 0 0 2px rgba(255,255,255,.7);
+  transform: translate(-50%, -50%);
+}
+.tap--swipe { width: 12%; box-shadow: 0 0 0 2px rgba(255,255,255,.8), 0 0 18px rgba(255,255,255,.6); }
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-shot > img { animation: none; }
+  *, *::before, *::after { transition-duration: .01ms !important; }
+}

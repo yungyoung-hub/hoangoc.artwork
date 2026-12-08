@@ -1,0 +1,7 @@
+# internal documents, not used by the site
+*.docx
+*.backup*
+__pycache__/
+.claude/
+Thumbs.db
+desktop.ini
