@@ -761,7 +761,13 @@
     document.body.classList.toggle('at-end', cur === LAST);
     if (cur > 0) $('#hint').classList.add('is-gone');
     history.replaceState(null, '', '#' + cur);
+    if (cur !== lastCounted && window.gcCount) {
+      lastCounted = cur;
+      const room = cur === 0 ? 'Intro' : cur === LAST ? 'Contact' : PROJ[cur - 1].title;
+      window.gcCount('/#' + cur, pad(cur) + ' · ' + room);
+    }
   }
+  let lastCounted = -1;
   function bindGo(el) {
     el.addEventListener('click', e => { e.preventDefault(); const v = el.dataset.go; go(v === 'last' ? LAST : +v); });
   }

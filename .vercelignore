@@ -1,0 +1,11 @@
+.claude
+.git
+tools
+*.bat
+*.docx
+*.backup*
+__pycache__
+Thumbs.db
+desktop.ini
+.env*
+.vercel
