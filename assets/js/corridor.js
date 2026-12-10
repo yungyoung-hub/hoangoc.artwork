@@ -989,6 +989,14 @@
           ${j.groups.map(g => `<div class="pf__group">${g.h ? `<h4>${esc(g.h)}</h4>` : ''}<ul>${g.items.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}
         </div>`).join('')}
     </section>
+    ${PR.leadership ? `<section class="pf__sec"><h3>Leadership <span>&amp; collaboration</span></h3><div class="pf__group"><ul>${PR.leadership.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div></section>` : ''}
+    ${PR.education ? `<section class="pf__sec"><h3>Education</h3>
+      ${PR.education.map(e => `
+        <div class="pf__job">
+          <div class="pf__job-top"><h4 class="pf__co">${esc(e.school)}</h4><span class="pf__dates">${esc(e.dates)}</span></div>
+          <p class="pf__role">${esc(e.course)}${e.note ? ` <span class="pf__tag">${esc(e.note)}</span>` : ''}</p>
+        </div>`).join('')}
+    </section>` : ''}
     <section class="pf__sec"><h3>Toolkit</h3><ul class="pf__chips">${(PR.toolkit || []).map(t => `<li>${esc(t)}</li>`).join('')}</ul></section>
     ${PR.brands ? `<section class="pf__sec"><h3>Brands <span>I’ve designed for</span></h3><p class="pf__brands">${PR.brands.map(esc).join(' · ')}</p></section>` : ''}
     <section class="pf__sec"><h3>Contact</h3>

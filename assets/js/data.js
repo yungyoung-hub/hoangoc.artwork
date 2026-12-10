@@ -6,7 +6,7 @@
 
 window.PROFILE = {
   name: 'Hoàng Hoa Ngọc',
-  role: 'Creative Graphic Designer',
+  role: 'Creative Designer',
   since: 'Since 2021',
   location: 'Hanoi, Vietnam',
   email: 'ngochn271099@gmail.com',
@@ -15,27 +15,47 @@ window.PROFILE = {
   portrait: '1.info/86d5c36b-0e76-459d-a7f4-4ebdddc5edf9.png',
   intro: 'Nine rooms, one way of working: read the brief, find the one message that matters, then build a system that carries it to every touchpoint.',
   // shown when the portrait is clicked (from the intro site)
-  headline: 'Creative Graphic Designer · Since 2021 · Brand Systems, Campaign & Motion',
-  bio: 'Hi, I’m Ngọc, a creative graphic designer who takes one idea from brief to every touchpoint: key visuals, interactive ads, motion, events and packaging for brands.',
-  status: 'Open to full-time Senior Graphic Designer roles',
+  headline: 'Creative Designer · Campaign, Social & AI-powered Visuals',
+  bio: 'Creative designer with 4+ years taking campaigns from brief to key visual, social rollout and cross-platform adaptation for 30+ brands. I design social and in-app formats native to each platform, build visual systems that keep one idea consistent across every touchpoint, and use generative AI daily to move from concept to polished asset faster.',
+  status: 'Open to full-time Creative Designer roles',
   experience: [
     {
-      company: 'AWING Technologies and Media', dates: '03/2022 — Now', role: 'Graphic & Motion Designer', tag: 'Senior-level scope',
-      intro: 'I own visuals end to end, from concept to production, for advertisers on AWING’s Wi-Fi network and for AWING’s own brand.',
+      company: 'AWING Technologies and Media', dates: '03/2022 — Now', role: 'Graphic & Motion Designer',
+      intro: 'Location-based adtech on Wi-Fi networks. I own visuals end to end, from brief to production, across two scopes.',
       groups: [
-        { h: 'Creative & campaign design', items: ['Creative concepts & visual direction from brief', 'Key visual / main visual & campaign visual systems', 'Multi-touchpoint rollout & cross-platform adaptation', 'Banners (in-app / web), display & ad screens', 'Packaging, print & POSM', 'Event, exhibition & booth design (3D preview)'] },
-        { h: 'Social design & content', items: ['Always-on content: Facebook, Instagram, LinkedIn', 'Posts, carousels, video covers & short-form visuals', 'Launch series & social design systems', 'Visual ideas from communication goals & cultural moments'] },
-        { h: 'AI-powered creative production', items: ['Prompt → generate → refine → final output', 'Concept & prompt development (Claude, ChatGPT, Gemini)', 'AI image generation & refinement (ChatGPT, Gemini, Firefly)'] },
-        { h: 'Motion, interactive & leadership', items: ['Motion design & ad adaptation to channel specs', 'Interactive / gamified ad flows & screen UI', 'Mentoring & design review', 'Cross-functional work with marketing, sales, copywriters, motion', 'Print vendors & event agencies'] }
+        { h: 'Scope 1 — AWING Wi-Fi · advertiser campaigns', items: [
+          'Static and motion display ads for brands such as Coca-Cola, Samsung, CGV, Garnier and Geely: from brief to layout and animation, adapted to the Wi-Fi format, mobile screen specs and each brand’s guideline',
+          'Interactive and gamified ad concepts built on brand insight (Garnier, OMO): game idea, interaction flow, screen UI and states',
+          'UX research and UI redesign on in-app style ad flows, working with the internal tech team on what the format could deliver'] },
+        { h: 'Scope 2 — AWING Branding · company brand', items: [
+          'Brand guideline refresh: visual rules, icon set, mockup and photography standards that every team now follows',
+          'Campaign key visuals and their rollout across stage, email, social, POSM, microsite / webview UI and an interactive card game',
+          'Seasonal campaigns around cultural moments, from brainstorm to production: gift box, dieline, postcard set and Wi-Fi mini-games on one campaign line',
+          'Exhibition booth (concept, 3D preview) and bilingual brochure on a budget',
+          'Always-on feed for AWING’s owned channels (Facebook, LinkedIn, Zalo OA, blog): post templates, carousels, video covers, product-launch series and motion posts, each designed native to its platform, turning communication goals into visual ideas with copywriters and marketing'] },
+        { h: 'Across both scopes — AI-powered production', items: [
+          'Generative AI in the daily workflow for image creation, visual enhancement and rapid prototyping: prompt → generate → refine → final polish (ChatGPT, Gemini, Firefly, Claude)',
+          'AI upscaling and enhancement: Topaz',
+          'AI video: Higgsfield, Seedance'] }
       ]
     },
     {
-      company: 'GHTK Giao Hàng Tiết Kiệm', dates: '08/2021 — 01/2022', role: 'Employer Branding & Designer Collaborator', tag: 'Employer',
-      groups: [{ h: '', items: ['Recruitment fanpage images & video', 'Employer branding content', 'Event collateral: brochures, banners, standees, catalogs, backdrops'] }]
+      company: 'GHTK Giao Hàng Tiết Kiệm', dates: '08/2021 — 01/2022', role: 'Employer Branding & Designer Collaborator',
+      groups: [{ h: '', items: ['Designed recruitment fanpage posts and short videos', 'Employer branding visuals for social', 'Event collateral: brochures, banners, standees, catalogs, backdrops'] }]
     }
   ],
-  toolkit: ['Photoshop', 'Illustrator', 'InDesign', 'After Effects', 'Premiere Pro', 'Figma', 'Claude', 'ChatGPT', 'Gemini', 'Firefly'],
-  brands: ['Coca-Cola', 'Samsung', 'Grab', 'Garnier', 'Suntory TEA+', 'Vinhomes', 'CGV', 'Sacombank', 'Philips', 'Sprite', 'Yamaha', 'Geely', 'Vietravel', 'Vietnam Airlines', 'Acecook', 'NAPAS', 'Omnicom Media Group', 'NTT e-Asia', 'OMO']
+  leadership: [
+    'Mentoring and design review for designers on the team',
+    'Briefing event agencies and quality-checking their output against the brand guideline',
+    'Working with account, marketing, sales and the internal tech team',
+    'Managing print vendors and event agencies through production'
+  ],
+  education: [
+    { school: 'Arena Multimedia', course: 'Graphic & Multimedia Design', note: 'Distinction', dates: '2021 — 2022' },
+    { school: 'Hanoi University of Science and Technology', course: 'Chemical Engineering', dates: '2017 — 2022' }
+  ],
+  toolkit: ['Photoshop', 'Illustrator', 'InDesign', 'After Effects', 'Premiere Pro', 'Figma', 'ChatGPT', 'Gemini', 'Claude', 'Firefly', 'Topaz', 'Higgsfield', 'Seedance'],
+  brands: ['Coca-Cola', 'Samsung', 'Grab', 'Garnier', 'Suntory TEA+', 'Vinhomes', 'CGV', 'Sacombank', 'Philips', 'Sprite', 'Yamaha', 'Geely', 'Vietravel', 'Vietnam Airlines', 'Acecook', 'NAPAS', 'OMO', 'Honda', 'Gamuda', 'Lynk & Co', 'Khải Hoàn Land', 'BIDV', 'Vietinbank', 'Nestlé']
 };
 
 (function () {
