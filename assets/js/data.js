@@ -15,47 +15,50 @@ window.PROFILE = {
   portrait: '1.info/86d5c36b-0e76-459d-a7f4-4ebdddc5edf9.png',
   intro: 'Nine rooms, one way of working: read the brief, find the one message that matters, then build a system that carries it to every touchpoint.',
   // shown when the portrait is clicked (from the intro site)
-  headline: 'Creative Designer · Campaign, Social & AI-powered Visuals',
-  bio: 'Creative designer with 4+ years taking campaigns from brief to key visual, social rollout and cross-platform adaptation for 30+ brands. I design social and in-app formats native to each platform, build visual systems that keep one idea consistent across every touchpoint, and use generative AI daily to move from concept to polished asset faster.',
-  status: 'Open to full-time Creative Designer roles',
+  headline: "Creative Designer",
+  bio: "Creative designer with more than 4 years of experience turning briefs into key visuals, social rollouts and cross-platform adaptations for over 30 brands. I create social and in-app formats tailored to each platform, build visual systems that keep one campaign idea consistent across all touchpoints, and use generative AI in my daily work to move from concept to finished asset faster.",
   experience: [
     {
-      company: 'AWING Technologies and Media', dates: '03/2022 — Now', role: 'Graphic & Motion Designer',
-      intro: 'Location-based adtech on Wi-Fi networks. I own visuals end to end, from brief to production, across two scopes.',
+      company: "AWING Technologies and Media", dates: "03/2022 - Present", role: "Graphic Design Specialist",
+      intro: "AWING is a location-based advertising technology company operating on Wi-Fi networks. I am responsible for visuals from brief to production across two areas of work.",
       groups: [
-        { h: 'Scope 1 — AWING Wi-Fi · advertiser campaigns', items: [
-          'Static and motion display ads for brands such as Coca-Cola, Samsung, CGV, Garnier and Geely: from brief to layout and animation, adapted to the Wi-Fi format, mobile screen specs and each brand’s guideline',
-          'Interactive and gamified ad concepts built on brand insight (Garnier, OMO): game idea, interaction flow, screen UI and states',
-          'UX research and UI redesign on in-app style ad flows, working with the internal tech team on what the format could deliver'] },
-        { h: 'Scope 2 — AWING Branding · company brand', items: [
-          'Brand guideline refresh: visual rules, icon set, mockup and photography standards that every team now follows',
-          'Campaign key visuals and their rollout across stage, email, social, POSM, microsite / webview UI and an interactive card game',
-          'Seasonal campaigns around cultural moments, from brainstorm to production: gift box, dieline, postcard set and Wi-Fi mini-games on one campaign line',
-          'Exhibition booth (concept, 3D preview) and bilingual brochure on a budget',
-          'Always-on feed for AWING’s owned channels (Facebook, LinkedIn, Zalo OA, blog): post templates, carousels, video covers, product-launch series and motion posts, each designed native to its platform, turning communication goals into visual ideas with copywriters and marketing'] },
-        { h: 'Across both scopes — AI-powered production', items: [
-          'Generative AI in the daily workflow for image creation, visual enhancement and rapid prototyping: prompt → generate → refine → final polish (ChatGPT, Gemini, Firefly, Claude)',
-          'AI upscaling and enhancement: Topaz',
-          'AI video: Higgsfield, Seedance'] }
+        { h: "Advertiser campaigns (AWING Wi-Fi)", items: [
+          "Designed static and animated display ads for brands, taking each one from brief through layout and animation, and adapting it to the Wi-Fi ad format, mobile screen specifications and the client's brand guidelines.",
+          "Developed interactive and gamified ad concepts from brand insights, covering the game idea, interaction flow, screen UI and interface states.",
+          "Conducted UX research and redesigned the UI of in-app style ad flows, working with the internal tech team to confirm what each format could support."] },
+        { h: "Company brand (AWING Branding)", items: [
+          "Refreshed the AWING brand guidelines, setting visual rules, an icon set, and mockup and photography standards that all teams now follow.",
+          "Produced event assets: created key visuals and adapted them for stage screens, email, social media, POSM, microsite and webview UI, and an interactive card game; designed an exhibition booth from concept to 3D preview, with a bilingual brochure, on a limited budget.",
+          "Led seasonal campaigns built around cultural moments from brainstorming to production, including a gift box set, dieline and Wi-Fi mini-games under one campaign idea.",
+          "Designed the always-on content for AWING's owned channels (Facebook, LinkedIn, Zalo OA and blog), including post templates, carousels, video covers, product launch series and motion posts tailored to each platform, and worked with marketing to turn communication goals into visual ideas."] },
+        { h: "AI-powered production", items: [
+          "Apply generative AI daily for image creation, visual enhancement and rapid prototyping, following a prompt, generate, refine and final polish workflow with ChatGPT, Gemini, Firefly and Claude.",
+          "Upscale and enhance images with Topaz.",
+          "Create AI video with Higgsfield and Seedance."] },
+        { h: "Leadership and collaboration", items: [
+          "Mentor designers on the team and run design reviews.",
+          "Brief event agencies and quality-check their output against the brand guidelines.",
+          "Collaborate with account, marketing, sales and the internal tech team.",
+          "Manage print vendors and event agencies throughout production."] }
       ]
     },
     {
-      company: 'GHTK Giao Hàng Tiết Kiệm', dates: '08/2021 — 01/2022', role: 'Employer Branding & Designer Collaborator',
-      groups: [{ h: '', items: ['Designed recruitment fanpage posts and short videos', 'Employer branding visuals for social', 'Event collateral: brochures, banners, standees, catalogs, backdrops'] }]
+      company: "GHTK (Giao Hàng Tiết Kiệm)", dates: "08/2021 - 01/2022", role: "Employer Branding and Design Collaborator",
+      groups: [
+        { h: "", items: [
+          "Designed recruitment posts and short videos for the company fanpage.",
+          "Created employer branding visuals for social media.",
+          "Designed event materials, including brochures, banners, standees, catalogs and backdrops."] }
+      ]
     }
   ],
-  leadership: [
-    'Mentoring and design review for designers on the team',
-    'Briefing event agencies and quality-checking their output against the brand guideline',
-    'Working with account, marketing, sales and the internal tech team',
-    'Managing print vendors and event agencies through production'
-  ],
   education: [
-    { school: 'Arena Multimedia', course: 'Graphic & Multimedia Design', note: 'Distinction', dates: '2021 — 2022' },
-    { school: 'Hanoi University of Science and Technology', course: 'Chemical Engineering', dates: '2017 — 2022' }
+    {school: "Arena Multimedia", course: "Graphic and Multimedia Design", dates: "2021 - 2022", note: "Distinction"},
+    {school: "Hanoi University of Science and Technology", course: "Chemical Engineering", dates: "2017 - 2022"},
+    {school: "IELTS", course: "Overall band 6.0", dates: ""}
   ],
-  toolkit: ['Photoshop', 'Illustrator', 'InDesign', 'After Effects', 'Premiere Pro', 'Figma', 'ChatGPT', 'Gemini', 'Claude', 'Firefly', 'Topaz', 'Higgsfield', 'Seedance'],
-  brands: ['Coca-Cola', 'Samsung', 'Grab', 'Garnier', 'Suntory TEA+', 'Vinhomes', 'CGV', 'Sacombank', 'Philips', 'Sprite', 'Yamaha', 'Geely', 'Vietravel', 'Vietnam Airlines', 'Acecook', 'NAPAS', 'OMO', 'Honda', 'Gamuda', 'Lynk & Co', 'Khải Hoàn Land', 'BIDV', 'Vietinbank', 'Nestlé']
+  skills: ["Creative concept development", "Key visual design", "Display advertising", "Motion graphics", "UI design", "UX research", "Packaging design", "Generative AI", "Design review", "Team mentoring"],
+  toolkit: ["Adobe Photoshop", "Adobe Illustrator", "Adobe InDesign", "Adobe After Effects", "Adobe Premiere Pro", "Figma", "ChatGPT", "Gemini", "Claude", "Adobe Firefly", "Topaz", "Higgsfield", "Seedance"]
 };
 
 (function () {

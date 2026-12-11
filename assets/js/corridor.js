@@ -997,6 +997,7 @@
           <p class="pf__role">${esc(e.course)}${e.note ? ` <span class="pf__tag">${esc(e.note)}</span>` : ''}</p>
         </div>`).join('')}
     </section>` : ''}
+    ${PR.skills ? `<section class="pf__sec"><h3>Skills</h3><ul class="pf__chips">${PR.skills.map(t => `<li>${esc(t)}</li>`).join('')}</ul></section>` : ''}
     <section class="pf__sec"><h3>Toolkit</h3><ul class="pf__chips">${(PR.toolkit || []).map(t => `<li>${esc(t)}</li>`).join('')}</ul></section>
     ${PR.brands ? `<section class="pf__sec"><h3>Brands <span>I’ve designed for</span></h3><p class="pf__brands">${PR.brands.map(esc).join(' · ')}</p></section>` : ''}
     <section class="pf__sec"><h3>Contact</h3>
