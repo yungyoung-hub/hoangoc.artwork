@@ -68,30 +68,27 @@ window.VI = {
     location: 'Hà Nội, Việt Nam',
     intro: 'Chín căn phòng, một cách làm việc: đọc kỹ đề bài, tìm ra một thông điệp quan trọng nhất, rồi xây một hệ thống mang thông điệp đó đến mọi điểm chạm.',
     headline: 'Creative Designer',
-    bio: 'Creative designer với hơn 4 năm kinh nghiệm biến brief thành key visual, chuỗi nội dung social và các bản chuyển thể đa nền tảng cho hơn 30 thương hiệu. Tôi thiết kế định dạng social và in-app phù hợp với từng nền tảng, xây hệ thống hình ảnh giữ một ý tưởng chiến dịch nhất quán ở mọi điểm chạm, và dùng AI tạo sinh hằng ngày để đi từ ý tưởng đến thành phẩm nhanh hơn.',
+    bio: 'Mình là Creative Designer với hơn 4 năm kinh nghiệm thiết kế, định hướng hình ảnh và xây dựng hệ thống thị giác cho thương hiệu. Điểm mạnh của mình là tư duy đồng bộ, nhất quán để mọi kênh truyền thông, từ mạng xã hội, sự kiện đến chiến dịch quảng cáo số, đều nói chung một ngôn ngữ thẩm mỹ rõ ràng và nhất quán, phù hợp với định hướng hình ảnh của thương hiệu.',
     experience: [
       {
-        dates: '03/2022 - Hiện tại', role: 'Chuyên viên Thiết kế Đồ họa',
-        intro: 'AWING là công ty công nghệ quảng cáo theo vị trí, vận hành trên mạng Wi-Fi. Tôi phụ trách hình ảnh từ brief đến sản xuất ở hai mảng công việc.',
+        dates: '03/2022 - Hiện tại', role: 'Chuyên viên Thiết kế Đồ họa (Định hướng hình ảnh các kênh)',
+        intro: '',
         groups: [
-          { h: 'Chiến dịch cho nhà quảng cáo (AWING Wi-Fi)', items: [
-            'Thiết kế quảng cáo hiển thị tĩnh và động cho các thương hiệu, đi từ brief qua bố cục và chuyển động, rồi chuyển thể theo định dạng quảng cáo Wi-Fi, thông số màn hình di động và brand guideline của khách hàng.',
-            'Phát triển ý tưởng quảng cáo tương tác và gamification từ insight thương hiệu, gồm ý tưởng game, luồng tương tác, UI màn hình và các trạng thái giao diện.',
-            'Nghiên cứu UX và thiết kế lại UI cho các luồng quảng cáo dạng in-app, phối hợp với đội kỹ thuật nội bộ để xác định những gì mỗi định dạng làm được.'] },
-          { h: 'Thương hiệu công ty (AWING Branding)', items: [
-            'Làm mới brand guideline của AWING: quy tắc hình ảnh, bộ icon, chuẩn mockup và chuẩn ảnh mà mọi bộ phận hiện đang áp dụng.',
-            'Sản xuất ấn phẩm sự kiện: thiết kế key visual và chuyển thể cho màn hình sân khấu, email, mạng xã hội, POSM, microsite, UI webview và một game lật thẻ tương tác; thiết kế gian hàng triển lãm từ ý tưởng đến phối cảnh 3D, kèm brochure song ngữ, với ngân sách hạn chế.',
-            'Dẫn dắt các chiến dịch theo mùa gắn với dịp văn hóa, từ brainstorm đến sản xuất, gồm bộ hộp quà, dieline và mini-game Wi-Fi chung một ý tưởng chiến dịch.',
-            'Thiết kế nội dung thường xuyên cho các kênh của AWING (Facebook, LinkedIn, Zalo OA và blog): template bài đăng, carousel, ảnh bìa video, chuỗi ra mắt sản phẩm và bài motion theo từng nền tảng; phối hợp với marketing để biến mục tiêu truyền thông thành ý tưởng hình ảnh.'] },
-          { h: 'Sản xuất với AI', items: [
-            'Dùng AI tạo sinh hằng ngày để tạo ảnh, nâng chất lượng hình ảnh và làm mẫu nhanh, theo quy trình prompt, tạo, tinh chỉnh và hoàn thiện với ChatGPT, Gemini, Firefly và Claude.',
-            'Nâng độ phân giải và làm nét ảnh bằng Topaz.',
-            'Làm video AI bằng Higgsfield và Seedance.'] },
-          { h: 'Dẫn dắt và phối hợp', items: [
-            'Hướng dẫn các designer trong nhóm và tổ chức review thiết kế.',
-            'Brief cho agency sự kiện và kiểm tra chất lượng sản phẩm của họ theo brand guideline.',
-            'Phối hợp với các bộ phận account, marketing, sales và đội kỹ thuật nội bộ.',
-            'Quản lý nhà in và agency sự kiện trong suốt quá trình sản xuất.'] }
+          { h: 'Định hướng hình ảnh và Hệ thống thương hiệu (AWING Branding)', items: [
+            'Xây dựng và định hướng phần nhìn xuyên suốt cho các kênh truyền thông của AWING (Facebook, LinkedIn, Zalo OA, blog): đặt chuẩn thẩm mỹ, nhịp điệu nội dung và phối hợp cùng team marketing để chuyển hóa mục tiêu truyền thông thành những câu chuyện hình ảnh gần gũi, đúng chất thương hiệu.',
+            'Làm mới toàn bộ brand guideline của công ty: chuẩn hóa quy tắc hình ảnh, bộ icon, mockup và chuẩn nhiếp ảnh để các phòng ban dùng chung, đảm bảo mọi ấn phẩm ra ngoài đều nói chung một “ngôn ngữ”.',
+            'Đảm nhiệm vị trí art direction cho các sự kiện lớn nhỏ: từ việc chốt concept key visual, thiết kế không gian (backdrop sân khấu, gian hàng 3D), ấn phẩm POSM (brochure, standee) cho đến đồng bộ trải nghiệm số qua microsite, email, game tương tác và quà tặng.'] },
+          { h: 'Định hướng trải nghiệm quảng cáo (AWING Wi-Fi)', items: [
+            'Dẫn dắt phần hình ảnh cho các chiến dịch quảng cáo tĩnh và động của nhãn hàng: cân bằng giữa việc giữ đúng tinh thần brand guideline của khách và tối ưu trải nghiệm hiển thị trên nền tảng Wi-Fi, màn hình di động.',
+            'Phát triển concept quảng cáo tương tác và gamification từ insight thương hiệu, đi từ nghiên cứu người dùng, phác thảo luồng trải nghiệm cho tới hoàn thiện UI.',
+            'Phối hợp đa phòng ban với đội ngũ kỹ thuật để nghiên cứu UX, nâng cấp UI cho các luồng quảng cáo in-app và mở rộng giới hạn sáng tạo của từng định dạng.'] },
+          { h: 'Ứng dụng AI vào định hướng và sản xuất', items: [
+            'Chủ động tích hợp AI vào quy trình làm việc để mở rộng biên độ ý tưởng, phác thảo moodboard và thử nghiệm hướng hình ảnh nhanh với ChatGPT, Gemini, Firefly và Claude.',
+            'Nâng cao chất lượng và độ sắc nét ấn phẩm bằng Topaz; thử nghiệm hướng đi mới qua video AI với Higgsfield và Seedance.'] },
+          { h: 'Dẫn dắt và Phối hợp', items: [
+            'Xây dựng framework, tối ưu quy trình làm việc, hướng dẫn các bạn designer trong nhóm và điều phối các buổi review để giữ vững chất lượng đầu ra.',
+            'Lên brief, định hướng thẩm mỹ và nghiệm thu sản phẩm của agency sự kiện cũng như nhà in, đảm bảo mọi thứ khi bước ra đời thực đều đúng với tinh thần ban đầu.',
+            'Làm cầu nối kết nối mượt mà giữa các team account, marketing, sales và tech trong suốt quá trình triển khai dự án.'] }
         ]
       },
       {
