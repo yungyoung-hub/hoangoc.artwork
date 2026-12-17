@@ -112,13 +112,6 @@ window.PROFILE = {
       challenge: "AWING had grown from public Wi-Fi marketing into a location-based adtech platform working with international brands and agencies, but its image still looked like a small start-up and was inconsistent from one department to the next. The task was to refresh the identity so AWING presents itself properly as a global adtech company, with rules strict enough to keep it consistent in every market.",
       approach: "Rather than polishing the surface, this refresh focused on making the brand more recognizable through complete consistency. I rebuilt the structure of the parent brand and its sub-brands so that, placed side by side, they clearly read as one family. From the core design style (inspired by the curve of the Wi-Fi signal) and the rules for the logo, typography and colour palette to the stock photo library and the icon set, everything was clearly standardized, so every piece that goes out to market speaks AWING's one visual language.",
       keyMessage: "AWING is a global adtech company, and it should look exactly like one on every screen, in every market.",
-      system: [
-        { t: 'Logo & sub-brands', d: 'One lockup logic for the parent brand and every product name, built on the arc grid.' },
-        { t: 'Colour', d: 'A tighter palette with approved pairings for every background, so each surface looks deliberate.' },
-        { t: 'Typography', d: 'Plus Jakarta Sans as the single typeface, from pitch decks to ad screens.' },
-        { t: 'Phone mockup', d: 'One angle and one frame for every ad showcase; the same device later becomes the MMA booth.' },
-        { t: 'Photography & icons', d: 'Rules for place-based photography and a full icon set drawn on the same grid, replacing the ones teams kept improvising.' }
-      ],
       wall: [
         { type: 'frame', img: F(BG, 'v3-01.jpg'), ratio: 16 / 9 },
         { type: 'frame', img: F(BG, 'v3-37.jpg'), ratio: 16 / 9 }
@@ -143,14 +136,6 @@ window.PROFILE = {
       challenge: "For AWING's 10th anniversary, the company needed a truly formal and professional event to mark a turning point and open a new chapter in its journey to establish itself in Vietnam and internationally.",
       approach: "Built closely around the message “AWING: The Next Chapter – 10 years and beyond”, the core idea was distilled into one clear and evocative metaphor: a single arrow of light reaching forward. This visual language was kept consistent across every piece, turning the spirit of moving forward into the instant signature of the whole event.",
       keyMessage: 'Ten years in, AWING is moving forward: the next chapter starts here.',
-      system: [
-        { t: 'Stage & broadcast', d: 'The chevron at full scale, light pushing forward behind the speakers.' },
-        { t: 'VTV app & web banners', d: 'Chevron cropped to one side, message on the other, re-cut per ratio.' },
-        { t: 'Email & link thumbnails', d: 'Only the chevron, the date and the venue: what has to be read at a glance.' },
-        { t: 'Microsite', d: 'Live countdown and agenda on desktop and mobile, built from the same blocks as the key visual.' },
-        { t: 'Card game', d: 'Flip-to-match cards that introduce AWING’s product family, so guests learn the portfolio while they play.' },
-        { t: 'Agency brief & QC', d: 'I wrote the creative brief for the event agency and reviewed every piece against the key visual and the brand guideline before production, so stage, print and screens stayed in one direction.' }
-      ],
       wall: [
         { type: 'desktop', img: F(SUB, 'summit-desktop.jpg'), scroll: true },
         { type: 'phone', src: F(SUB, 'axn.mp4'), fit: 'screen' }

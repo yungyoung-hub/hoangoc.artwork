@@ -149,13 +149,6 @@ window.VI = {
       challenge: 'AWING đã chuyển mình từ marketing qua Wi-Fi công cộng thành nền tảng adtech theo vị trí làm việc với các thương hiệu và agency quốc tế, nhưng hình ảnh vẫn mang dáng dấp một start-up nhỏ và thiếu đồng nhất giữa các phòng ban. Bài toán là làm mới nhận diện để AWING hiện diện chuẩn chỉnh như một công ty adtech toàn cầu, với bộ quy tắc đủ chặt để giữ tính nhất quán ở mọi thị trường.',
       approach: 'Thay vì chỉ làm đẹp bề mặt, đợt làm mới này tập trung tăng cường độ nhận diện thông qua sự đồng bộ tuyệt đối. Mình xây dựng lại cấu trúc cho thương hiệu mẹ cùng hệ thống các sub-brand để khi đặt cạnh nhau vẫn thấy rõ một gia đình thống nhất. Từ style thiết kế chủ đạo (lấy cảm hứng từ đường cong tín hiệu Wi-Fi), quy tắc sử dụng logo, kiểu chữ, bảng màu cho đến kho ảnh stock và bộ icon đều được chuẩn hóa rõ ràng, giúp mọi ấn phẩm khi bước ra thị trường đều nói chung một ngôn ngữ thị giác của AWING.',
       keyMessage: 'AWING là một công ty adtech toàn cầu, và cần trông đúng như vậy trên mọi màn hình, ở mọi thị trường.',
-      system: [
-        { t: 'Logo và thương hiệu con', d: 'Một logic ghép logo cho thương hiệu mẹ và mọi tên sản phẩm, dựng trên lưới đường cong.' },
-        { t: 'Màu sắc', d: 'Bảng màu gọn hơn với các cặp màu được duyệt cho từng nền, để mọi bề mặt đều có chủ đích.' },
-        { t: 'Kiểu chữ', d: 'Plus Jakarta Sans là kiểu chữ duy nhất, từ slide pitch đến màn hình quảng cáo.' },
-        { t: 'Mockup điện thoại', d: 'Một góc chụp và một khung cho mọi lần trình diễn quảng cáo; chính chiếc điện thoại này sau đó trở thành gian hàng MMA.' },
-        { t: 'Ảnh và icon', d: 'Quy tắc chụp ảnh theo địa điểm và một bộ icon đầy đủ vẽ trên cùng lưới, thay cho những icon các bộ phận vẫn tự chế.' }
-      ],
       galleryTitles: ['Các trang guideline']
     },
 
@@ -170,14 +163,6 @@ window.VI = {
       challenge: "Nhân dịp AWING tròn 10 tuổi, công ty cần một sự kiện thực sự trang trọng và chuyên nghiệp để đánh dấu cột mốc chuyển mình, mở ra một chương mới trên hành trình khẳng định vị thế tại thị trường Việt Nam cũng như quốc tế.",
       approach: "Bám sát thông điệp “AWING: The Next Chapter – 10 years and beyond”, ý tưởng chủ đạo được tinh gọn thành một hình ảnh ẩn dụ rõ ràng và giàu sức gợi: một mũi tên ánh sáng duy nhất vươn về phía trước. Ngôn ngữ thị giác này được giữ xuyên suốt và đồng bộ trên mọi ấn phẩm, biến tinh thần tiến bước thành điểm nhận diện ngay lập tức của cả sự kiện.",
       keyMessage: 'Sau mười năm, AWING tiếp tục tiến lên: chương tiếp theo bắt đầu từ đây.',
-      system: [
-        { t: 'Sân khấu và truyền hình', d: 'Mũi tên ở kích thước lớn nhất, ánh sáng đẩy về phía trước sau lưng diễn giả.' },
-        { t: 'Ứng dụng VTV và banner web', d: 'Mũi tên cắt về một bên, thông điệp ở bên còn lại, dựng lại theo từng tỉ lệ.' },
-        { t: 'Thumbnail email và đường link', d: 'Chỉ giữ mũi tên, ngày và địa điểm: những gì phải đọc được trong một cái liếc.' },
-        { t: 'Microsite', d: 'Đồng hồ đếm ngược và lịch trình trên desktop và mobile, dựng từ cùng các khối của key visual.' },
-        { t: 'Game lật thẻ', d: 'Lật thẻ để ghép cặp, giới thiệu các sản phẩm của AWING, để khách vừa chơi vừa hiểu danh mục sản phẩm.' },
-        { t: 'Brief agency và kiểm tra chất lượng', d: 'Tôi viết brief sáng tạo cho agency sự kiện và duyệt từng hạng mục theo key visual và brand guideline trước khi sản xuất, để sân khấu, ấn phẩm in và màn hình đi cùng một hướng.' }
-      ],
       galleryTitles: ['Microsite', 'Game tương tác', 'Key visual và chuyển thể', 'Social']
     },
 
