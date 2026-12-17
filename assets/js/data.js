@@ -16,30 +16,26 @@ window.PROFILE = {
   intro: 'Nine rooms, one way of working: read the brief, find the one message that matters, then build a system that carries it to every touchpoint.',
   // shown when the portrait is clicked (from the intro site)
   headline: "Creative Designer",
-  bio: "Creative designer with more than 4 years of experience turning briefs into key visuals, social rollouts and cross-platform adaptations for over 30 brands. I create social and in-app formats tailored to each platform, build visual systems that keep one campaign idea consistent across all touchpoints, and use generative AI in my daily work to move from concept to finished asset faster.",
+  bio: "Creative Designer with more than 4 years of experience in design, visual direction and building visual systems for brands. My strength is thinking in systems: making sure every channel, from social media and events to digital ad campaigns, speaks one clear and consistent visual language that fits the brand's direction.",
   experience: [
     {
-      company: "AWING Technologies and Media", dates: "03/2022 - Present", role: "Graphic Design Specialist",
-      intro: "AWING is a location-based advertising technology company operating on Wi-Fi networks. I am responsible for visuals from brief to production across two areas of work.",
+      company: "AWING Technologies and Media", dates: "03/2022 - Present", role: "Graphic Design Specialist (Channel Visual Direction)",
       groups: [
-        { h: "Advertiser campaigns (AWING Wi-Fi)", items: [
-          "Designed static and animated display ads for brands, taking each one from brief through layout and animation, and adapting it to the Wi-Fi ad format, mobile screen specifications and the client's brand guidelines.",
-          "Developed interactive and gamified ad concepts from brand insights, covering the game idea, interaction flow, screen UI and interface states.",
-          "Conducted UX research and redesigned the UI of in-app style ad flows, working with the internal tech team to confirm what each format could support."] },
-        { h: "Company brand (AWING Branding)", items: [
-          "Refreshed the AWING brand guidelines, setting visual rules, an icon set, and mockup and photography standards that all teams now follow.",
-          "Produced event assets: created key visuals and adapted them for stage screens, email, social media, POSM, microsite and webview UI, and an interactive card game; designed an exhibition booth from concept to 3D preview, with a bilingual brochure, on a limited budget.",
-          "Led seasonal campaigns built around cultural moments from brainstorming to production, including a gift box set, dieline and Wi-Fi mini-games under one campaign idea.",
-          "Designed the always-on content for AWING's owned channels (Facebook, LinkedIn, Zalo OA and blog), including post templates, carousels, video covers, product launch series and motion posts tailored to each platform, and worked with marketing to turn communication goals into visual ideas."] },
-        { h: "AI-powered production", items: [
-          "Apply generative AI daily for image creation, visual enhancement and rapid prototyping, following a prompt, generate, refine and final polish workflow with ChatGPT, Gemini, Firefly and Claude.",
-          "Upscale and enhance images with Topaz.",
-          "Create AI video with Higgsfield and Seedance."] },
+        { h: "Visual direction and brand system (AWING Branding)", items: [
+          "Built and led the visual direction across AWING's channels (Facebook, LinkedIn, Zalo OA, blog): set the aesthetic standard and content rhythm, and worked with the marketing team to turn communication goals into visual stories that feel close to the audience and true to the brand.",
+          "Refreshed the company's entire brand guideline: standardized the visual rules, icon set, mockups and photography standards shared by every department, so everything that goes out speaks one visual language.",
+          "Took on art direction for events large and small: from locking the key visual concept and designing spaces (stage backdrops, 3D booths) and POSM (brochures, standees) to keeping the digital experience consistent across microsite, email, interactive game and gifts."] },
+        { h: "Ad experience direction (AWING Wi-Fi)", items: [
+          "Lead the visuals for brands' static and motion ad campaigns, balancing faithfulness to each client's brand guideline with the best possible display on the Wi-Fi platform and mobile screens.",
+          "Develop interactive and gamified ad concepts from brand insights, going from user research and experience flow sketches to finished UI.",
+          "Work across departments with the tech team to research UX, upgrade the UI of in-app ad flows and push the creative limits of each format."] },
+        { h: "AI in direction and production", items: [
+          "Actively bring AI into the workflow to widen the range of ideas, sketch moodboards and test visual directions quickly with ChatGPT, Gemini, Firefly and Claude.",
+          "Raise the quality and sharpness of assets with Topaz, and explore new directions through AI video with Higgsfield and Seedance."] },
         { h: "Leadership and collaboration", items: [
-          "Mentor designers on the team and run design reviews.",
-          "Brief event agencies and quality-check their output against the brand guidelines.",
-          "Collaborate with account, marketing, sales and the internal tech team.",
-          "Manage print vendors and event agencies throughout production."] }
+          "Build frameworks, streamline the workflow, mentor the designers on the team and run review sessions to keep output quality high.",
+          "Write briefs, set the aesthetic direction and sign off the work of event agencies and print vendors, so everything that reaches the real world stays true to the original idea.",
+          "Act as a smooth bridge between the account, marketing, sales and tech teams throughout each project."] }
       ]
     },
     {
