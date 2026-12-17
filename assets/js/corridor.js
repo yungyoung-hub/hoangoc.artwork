@@ -731,7 +731,7 @@
       <h1 class="hud__title hud__title--name">${esc(PR.name)}</h1>
       <p class="hud__meta"><i style="background:var(--text)"></i>${esc(PR.role)} · ${esc(PR.since)} · ${esc(PR.location)}</p>
       <p class="hud__lead">${esc(PR.intro)}</p>
-      <div class="hud__actions"><button class="btn btn--solid" type="button" data-go="1">Begin the walk ${ICON.arrow}</button><button class="btn" type="button" data-profile>About me</button></div>`;
+      <div class="hud__actions"><button class="btn btn--solid" type="button" data-go="1">${L('Begin the walk')} ${ICON.arrow}</button><button class="btn" type="button" data-profile>${L('About me')}</button></div>`;
     if (i === LAST) return '';
     const p = PROJ[i - 1];
     return `
@@ -739,8 +739,8 @@
       <h2 class="hud__title">${esc(p.title)}</h2>
       <p class="hud__meta"><i style="background:${esc(p.accent)}"></i>${esc(p.kicker)} · ${esc(p.year)}</p>
       <div class="hud__actions">
-        <button class="btn btn--solid" type="button" data-open="${i - 1}">Enter the room ${ICON.arrow}</button>
-        <a class="btn" href="project.html?p=${encodeURIComponent(p.id)}">View the project ${ICON.out}</a>
+        <button class="btn btn--solid" type="button" data-open="${i - 1}">${L('Enter the room')} ${ICON.arrow}</button>
+        <a class="btn" href="project.html?p=${encodeURIComponent(p.id)}">${L('View the project')} ${ICON.out}</a>
       </div>`;
   }
   let hudTimer;
@@ -827,8 +827,8 @@
   cue.type = 'button'; cue.className = 'wall-cue'; cue.tabIndex = -1;
   const touch = matchMedia('(hover: none)').matches;
   const CUE = {
-    wall: `<span class="wall-cue__dot"></span>${touch ? 'Tap' : 'Click'} the work to open ${ICON.arrow}`,
-    portrait: `<span class="wall-cue__dot"></span>${touch ? 'Tap the portrait for my profile' : 'Move to scatter · click for my profile'}`
+    wall: `<span class="wall-cue__dot"></span>${L(touch ? 'Tap the work to open' : 'Click the work to open')} ${ICON.arrow}`,
+    portrait: `<span class="wall-cue__dot"></span>${L(touch ? 'Tap the portrait for my profile' : 'Move to scatter · click for my profile')}`
   };
   let cueMode = '';
   document.body.appendChild(cue);
@@ -868,24 +868,24 @@
       <h2 id="dTitle" class="detail__title">${esc(p.title)}</h2>
       <p class="hud__meta"><i style="background:${esc(p.accent)}"></i>${esc(p.kicker)}</p>
       <dl class="detail__meta">
-        <div><dt>Client</dt><dd>${esc(p.client)}</dd></div>
-        <div><dt>Year</dt><dd>${esc(p.year)}</dd></div>
-        <div><dt>Discipline</dt><dd>${p.tags.map(esc).join(', ')}</dd></div>
+        <div><dt>${L('Client')}</dt><dd>${esc(p.client)}</dd></div>
+        <div><dt>${L('Year')}</dt><dd>${esc(p.year)}</dd></div>
+        <div><dt>${L('Discipline')}</dt><dd>${p.tags.map(esc).join(', ')}</dd></div>
       </dl>
-      ${p.keyMessage ? `<blockquote class="keymsg"><span class="keymsg__k">Key message</span><p>${esc(p.keyMessage)}</p></blockquote>` : ''}
-      <section class="detail__sec"><h3><span>01</span> The brief</h3><p>${esc(p.challenge)}</p></section>
-      <section class="detail__sec"><h3><span>02</span> My approach — from message to idea</h3><p>${esc(p.approach)}</p></section>
-      ${p.system ? `<section class="detail__sec"><h3><span>03</span> One idea, every touchpoint</h3>
+      ${p.keyMessage ? `<blockquote class="keymsg"><span class="keymsg__k">${L('Key message')}</span><p>${esc(p.keyMessage)}</p></blockquote>` : ''}
+      <section class="detail__sec"><h3><span>01</span> ${L('The brief')}</h3><p>${esc(p.challenge)}</p></section>
+      <section class="detail__sec"><h3><span>02</span> ${L('My approach — from message to idea')}</h3><p>${esc(p.approach)}</p></section>
+      ${p.system ? `<section class="detail__sec"><h3><span>03</span> ${L('One idea, every touchpoint')}</h3>
         <dl class="tp">${p.system.map(x => `<div><dt>${esc(x.t)}</dt><dd>${esc(x.d)}</dd></div>`).join('')}</dl></section>` : ''}
-      ${p.caseStudy ? `<section class="detail__sec"><h3><span>${p.system ? '04' : '03'}</span> Case study — what the data changed</h3>
-        <div class="cs-ph">${p.caseStudy.phases.map(ph => `<div class="cs-ph__row"><div class="cs-ph__txt"><p class="cs-ph__tag">${esc(ph.tag)}</p><p><b>${esc(ph.title)}.</b> ${esc(ph.stat)}</p>${ph.demo ? `<a class="cs-demo" href="${esc(ph.demo)}" target="_blank" rel="noopener">Try the demo ↗</a>` : ''}</div>${ph.media ? `<div class="cs-ph__media">${ph.media.slice(0, 3).map(m => m.img ? `<img class="${m.ratio > 1 ? 'is-wide' : ''}" src="${url(m.img)}" alt="${esc(m.caption || ph.title)}" loading="lazy">` : `<video src="${url(m.src)}" muted loop autoplay playsinline aria-label="${esc(m.caption || ph.title)}"></video>`).join('')}</div>` : ''}</div>`).join('')}</div>
+      ${p.caseStudy ? `<section class="detail__sec"><h3><span>${p.system ? '04' : '03'}</span> ${L('Case study — what the data changed')}</h3>
+        <div class="cs-ph">${p.caseStudy.phases.map(ph => `<div class="cs-ph__row"><div class="cs-ph__txt"><p class="cs-ph__tag">${esc(ph.tag)}</p><p><b>${esc(ph.title)}.</b> ${esc(ph.stat)}</p>${ph.demo ? `<a class="cs-demo" href="${esc(ph.demo)}" target="_blank" rel="noopener">${L('Try the demo ↗')}</a>` : ''}</div>${ph.media ? `<div class="cs-ph__media">${ph.media.slice(0, 3).map(m => m.img ? `<img class="${m.ratio > 1 ? 'is-wide' : ''}" src="${url(m.img)}" alt="${esc(m.caption || ph.title)}" loading="lazy">` : `<video src="${url(m.src)}" muted loop autoplay playsinline aria-label="${esc(m.caption || ph.title)}"></video>`).join('')}</div>` : ''}</div>`).join('')}</div>
         ${p.caseStudy.resultsNote ? `<p class="cs-note">${esc(p.caseStudy.resultsNote)}</p>` : ''}<ul class="cs-res">${p.caseStudy.results.map(r => `<li><b>${esc(r.n)}</b><span>${esc(r.t)}</span></li>`).join('')}</ul></section>` : ''}
-      <section class="detail__sec"><h3><span>${String(3 + (p.system ? 1 : 0) + (p.caseStudy ? 1 : 0)).padStart(2, '0')}</span> Role</h3><p>${esc(p.role)}</p>
+      <section class="detail__sec"><h3><span>${String(3 + (p.system ? 1 : 0) + (p.caseStudy ? 1 : 0)).padStart(2, '0')}</span> ${L('Role')}</h3><p>${esc(p.role)}</p>
         <ul class="detail__list">${p.deliverables.map(d => `<li>${esc(d)}</li>`).join('')}</ul></section>
-      <div class="detail__actions"><a class="btn btn--solid" href="project.html?p=${encodeURIComponent(p.id)}">View the project ${ICON.out}</a>${(p.links || []).map(l => `<a class="btn" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ${ICON.out}</a>`).join('')}</div>
+      <div class="detail__actions"><a class="btn btn--solid" href="project.html?p=${encodeURIComponent(p.id)}">${L('View the project')} ${ICON.out}</a>${(p.links || []).map(l => `<a class="btn" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ${ICON.out}</a>`).join('')}</div>
       <button class="detail__next" type="button" data-next>
-        <span>${next ? 'Next piece — ' + pad(i + 1) : 'End of the walk'}</span>
-        <span class="detail__next-t">${esc(next ? next.title : 'Contact')} ${ICON.arrow}</span>
+        <span>${next ? L('Next piece — ') + pad(i + 1) : L('End of the walk')}</span>
+        <span class="detail__next-t">${esc(next ? next.title : L('Contact'))} ${ICON.arrow}</span>
       </button>`;
   }
   function showPiece(j, k) {
@@ -895,7 +895,7 @@
     dMedia.innerHTML = renderPiece(pc[k], p.title);
     dMedia.dataset.type = pc[k].type;
     bindTouches(dMedia); setVideos(dMedia, true);
-    dThumbs.innerHTML = pc.length > 1 ? pc.map((w, n) => `<button type="button" data-k="${n}" aria-label="Show piece ${n + 1}" aria-pressed="${n === k}">${pad(n + 1)}</button>`).join('') : '';
+    dThumbs.innerHTML = pc.length > 1 ? pc.map((w, n) => `<button type="button" data-k="${n}" aria-label="${L('Show piece ')}${n + 1}" aria-pressed="${n === k}">${pad(n + 1)}</button>`).join('') : '';
     dThumbs.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { open.k = +b.dataset.k; showPiece(j, open.k); }));
   }
   const pieces = p => p.wall.concat(p.wall2 || []);
@@ -976,11 +976,11 @@
   /* ================= Profile drawer (from the portrait) ================= */
   const profile = $('#profile'), pfBody = $('#pfBody');
   pfBody.innerHTML = `
-    <p class="eyebrow"><b>00</b> — About</p>
+    <p class="eyebrow"><b>00</b> — ${L('About')}</p>
     <h2 class="pf__name" id="pfName">${esc(PR.name)}</h2>
     <p class="pf__head">${esc(PR.headline || PR.role)}</p>
     <p class="pf__bio">${esc(PR.bio || PR.intro)}</p>
-    <section class="pf__sec"><h3>Experience <span>Where I’ve worked</span></h3>
+    <section class="pf__sec"><h3>${L('Experience')} <span>${L('Where I’ve worked')}</span></h3>
       ${(PR.experience || []).map(j => `
         <div class="pf__job">
           <div class="pf__job-top"><h4 class="pf__co">${esc(j.company)}</h4><span class="pf__dates">${esc(j.dates)}</span></div>
@@ -990,21 +990,21 @@
         </div>`).join('')}
     </section>
     ${PR.leadership ? `<section class="pf__sec"><h3>Leadership <span>&amp; collaboration</span></h3><div class="pf__group"><ul>${PR.leadership.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div></section>` : ''}
-    ${PR.education ? `<section class="pf__sec"><h3>Education</h3>
+    ${PR.education ? `<section class="pf__sec"><h3>${L('Education')}</h3>
       ${PR.education.map(e => `
         <div class="pf__job">
           <div class="pf__job-top"><h4 class="pf__co">${esc(e.school)}</h4><span class="pf__dates">${esc(e.dates)}</span></div>
           <p class="pf__role">${esc(e.course)}${e.note ? ` <span class="pf__tag">${esc(e.note)}</span>` : ''}</p>
         </div>`).join('')}
     </section>` : ''}
-    ${PR.skills ? `<section class="pf__sec"><h3>Skills</h3><ul class="pf__chips">${PR.skills.map(t => `<li>${esc(t)}</li>`).join('')}</ul></section>` : ''}
-    <section class="pf__sec"><h3>Toolkit</h3><ul class="pf__chips">${(PR.toolkit || []).map(t => `<li>${esc(t)}</li>`).join('')}</ul></section>
+    ${PR.skills ? `<section class="pf__sec"><h3>${L('Skills')}</h3><ul class="pf__chips">${PR.skills.map(t => `<li>${esc(t)}</li>`).join('')}</ul></section>` : ''}
+    <section class="pf__sec"><h3>${L('Toolkit')}</h3><ul class="pf__chips">${(PR.toolkit || []).map(t => `<li>${esc(t)}</li>`).join('')}</ul></section>
     ${PR.brands ? `<section class="pf__sec"><h3>Brands <span>I’ve designed for</span></h3><p class="pf__brands">${PR.brands.map(esc).join(' · ')}</p></section>` : ''}
-    <section class="pf__sec"><h3>Contact</h3>
+    <section class="pf__sec"><h3>${L('Contact')}</h3>
       <ul class="pf__contact"><li><a href="mailto:${esc(PR.email)}">${esc(PR.email)}</a></li><li><a href="tel:${esc(PR.phoneRaw)}">${esc(PR.phone)}</a></li><li>${esc(PR.location)}</li></ul>
       ${PR.status ? `<p class="pf__status">${esc(PR.status)}</p>` : ''}
     </section>
-    <div class="detail__actions"><button class="btn btn--solid" type="button" data-pf-walk>Begin the walk ${ICON.arrow}</button></div>`;
+    <div class="detail__actions"><button class="btn btn--solid" type="button" data-pf-walk>${L('Begin the walk')} ${ICON.arrow}</button></div>`;
   function openProfile() {
     if (!profile.hidden) return;
     lastFocus = document.activeElement; profile.hidden = false; pfBody.scrollTop = 0;

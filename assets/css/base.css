@@ -161,3 +161,21 @@ button { font: inherit; color: inherit; }
   .scroll-shot > img { animation: none; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+/* EN / VI switch (added by i18n.js) */
+.lang-btn { gap: 6px; font-family: var(--f-mono); font-size: 12px; letter-spacing: .04em; }
+.lang-btn span { opacity: .45; transition: opacity .2s; }
+.lang-btn span.is-on { opacity: 1; font-weight: 600; }
+.lang-btn i { font-style: normal; opacity: .3; }
+.lang-btn:hover span { opacity: 1; }
+.topbar__nav .btn, .pbar__nav .btn { white-space: nowrap; }
+@media (max-width: 480px) {
+  /* small phones: the switch shows only the language it switches to */
+  .lang-btn { padding: 0 13px; }
+  .lang-btn i, .lang-btn span.is-on { display: none; }
+  .lang-btn span { opacity: 1; }
+  .topbar__nav { gap: 6px; }
+  .topbar .btn { padding: 0 12px; }
+  .topbar .btn sup { display: none; }
+  .brand__name { font-size: 16px; }
+}

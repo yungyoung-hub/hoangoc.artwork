@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;500;600&family=Lexend:wght@400;500;600;700&family=Sora:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/base.css?v=1209p">
+  <link rel="stylesheet" href="assets/css/base.css?v=1217b">
   <link rel="stylesheet" href="assets/css/gallery.css?v=1209p">
   <!-- GoatCounter: count one view per room (#0, #1...), see corridor.js -->
   <script>
@@ -21,18 +21,18 @@
   <script data-goatcounter="https://hoangoc.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js" onload="(window.gcQueue || []).forEach(function (a) { goatcounter.count({ path: a[0], title: a[1] }); }); window.gcQueue = [];"></script>
 </head>
 <body class="is-intro">
-  <a class="skip" href="#hud">Skip to project info</a>
+  <a class="skip" href="#hud" data-i18n>Skip to project info</a>
 
   <div class="gl" id="gl" aria-hidden="true"></div>
 
   <header class="topbar">
     <a class="brand" href="#0" data-go="0">
       <span class="brand__name">Hoàng Hoa Ngọc</span>
-      <span class="brand__role">Creative designer, Hanoi</span>
+      <span class="brand__role" data-i18n>Creative designer, Hanoi</span>
     </a>
     <nav class="topbar__nav" aria-label="Main">
-      <button class="btn" type="button" id="openIndex" aria-haspopup="dialog">Index<sup>09</sup></button>
-      <button class="btn" type="button" data-go="last">Contact</button>
+      <button class="btn" type="button" id="openIndex" aria-haspopup="dialog"><span data-i18n>Index</span><sup>09</sup></button>
+      <button class="btn" type="button" data-go="last" data-i18n>Contact</button>
     </nav>
   </header>
 
@@ -40,18 +40,18 @@
     <section class="hud" id="hud" aria-live="polite" tabindex="-1"></section>
 
     <section class="contact" id="contact" aria-label="Contact" hidden>
-      <p class="contact__k">10 <span>/ End of the walk</span></p>
-      <h2 class="contact__t">Let’s make the<br>next piece together.</h2>
+      <p class="contact__k">10 <span>/ <b data-i18n style="font:inherit">End of the walk</b></span></p>
+      <h2 class="contact__t" data-i18n>Let’s make the<br>next piece together.</h2>
       <ul class="contact__list">
         <li><a id="cMail" href="#">email</a></li>
         <li><a id="cTel" href="#">phone</a></li>
         <li><span id="cLoc">location</span></li>
       </ul>
-      <button class="btn" type="button" data-go="0">Back to the entrance</button>
+      <button class="btn" type="button" data-go="0" data-i18n>Back to the entrance</button>
     </section>
 
-    <div class="hint" id="hint" aria-hidden="true"><span>Scroll</span><i></i></div>
-    <p class="skip-intro" id="skipIntro" aria-hidden="true">Click or scroll to skip</p>
+    <div class="hint" id="hint" aria-hidden="true"><span data-i18n>Scroll</span><i></i></div>
+    <p class="skip-intro" id="skipIntro" aria-hidden="true" data-i18n>Click or scroll to skip</p>
   </main>
 
   <!-- Project detail -->
@@ -80,7 +80,7 @@
   <div class="index-panel" id="indexPanel" role="dialog" aria-modal="true" aria-label="Project index" hidden>
     <div class="index-panel__inner">
       <div class="index-panel__head">
-        <p class="eyebrow">Index — 09 rooms</p>
+        <p class="eyebrow" data-i18n>Index — 09 rooms</p>
         <button class="icon-btn" type="button" data-close-index aria-label="Close index">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
         </button>
@@ -97,8 +97,10 @@
 
   <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
   <script src="assets/js/media.js?v=1209p"></script>
-  <script src="assets/js/data.js?v=1211a"></script>
+  <script src="assets/js/data.js?v=1217a"></script>
+  <script src="assets/js/data-vi.js?v=1217b"></script>
+  <script src="assets/js/i18n.js?v=1217b"></script>
   <script src="assets/js/shared.js?v=1209p"></script>
-  <script src="assets/js/corridor.js?v=1211a"></script>
+  <script src="assets/js/corridor.js?v=1217b"></script>
 </body>
 </html>
