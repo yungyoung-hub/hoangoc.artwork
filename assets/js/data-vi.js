@@ -162,13 +162,13 @@ window.VI = {
     'awing-summit-2026': {
       title: 'AWING Summit 2026: The Next Chapter',
       kicker: 'Chiến dịch sự kiện · Microsite · Game tương tác',
-      client: 'AWING, 10 năm và hơn thế nữa',
+      client: "AWING (10 năm và hơn thế nữa)",
       tags: ['Key visual', 'Microsite', 'Game tương tác', 'Chuyển thể'],
-      role: 'Graphic Designer, phụ trách key visual, hệ thống chuyển thể, UI microsite và game lật thẻ. Brief cho agency sự kiện và kiểm tra chất lượng từng sản phẩm, để cả sự kiện giữ một hướng sáng tạo và đúng brand guideline của AWING.',
-      deliverables: ['Key visual và hơn 10 bản chuyển thể', 'Microsite sự kiện (desktop và mobile)', 'Game tương tác lật thẻ', 'Brief agency và kiểm tra thiết kế khi sản xuất sự kiện', 'Ấn phẩm sân khấu, truyền hình và social'],
+      role: "",
+      deliverables: ["Định hướng visual direction tổng thể cho toàn bộ sự kiện.", "Thiết kế key visual và chuyển thể (adapt) đồng bộ sang các phiên bản chạy trên đa kênh.", "Thiết kế giao diện (UI) cho microsite và game tương tác.", "Lên brief cho agency sự kiện và trực tiếp kiểm tra chất lượng từng hạng mục đầu ra, đảm bảo mọi điểm chạm đều đi chung một hướng sáng tạo và bám sát brand guideline của AWING."],
       links: ['Xem microsite'],
-      challenge: 'AWING tròn mười tuổi, và một ý tưởng phải đứng vững trên màn LED sân khấu, trong ứng dụng VTV, trong ảnh thumbnail email và thành một trò chơi trên điện thoại. Microsite còn có nhiệm vụ riêng: biến lời mời thành lượt đăng ký.',
-      approach: '“The Next Chapter” nói về hướng đi, nên key visual là một mũi tên ánh sáng duy nhất hướng về phía trước. Ở thumbnail nó đọc như một mũi tên, trên sân khấu nó thành đường hầm ánh sáng, nhờ vậy ý tưởng sống được ở mọi kích thước brief liệt kê. Sau đó tôi chia nó thành một hệ thống chuyển thể chặt chẽ, để mỗi vị trí đều giữ mũi tên, ngày diễn ra và câu thông điệp, theo đúng thứ tự đó.',
+      challenge: "Nhân dịp AWING tròn 10 tuổi, công ty cần một sự kiện thực sự trang trọng và chuyên nghiệp để đánh dấu cột mốc chuyển mình, mở ra một chương mới trên hành trình khẳng định vị thế tại thị trường Việt Nam cũng như quốc tế.",
+      approach: "Bám sát thông điệp “AWING: The Next Chapter – 10 years and beyond”, ý tưởng chủ đạo được tinh gọn thành một hình ảnh ẩn dụ rõ ràng và giàu sức gợi: một mũi tên ánh sáng duy nhất vươn về phía trước. Ngôn ngữ thị giác này được giữ xuyên suốt và đồng bộ trên mọi ấn phẩm, biến tinh thần tiến bước thành điểm nhận diện ngay lập tức của cả sự kiện.",
       keyMessage: 'Sau mười năm, AWING tiếp tục tiến lên: chương tiếp theo bắt đầu từ đây.',
       system: [
         { t: 'Sân khấu và truyền hình', d: 'Mũi tên ở kích thước lớn nhất, ánh sáng đẩy về phía trước sau lưng diễn giả.' },

@@ -68,7 +68,7 @@
     </section>`; })() : ''}
 
     <section class="pstory pstory--role" aria-label="Role">
-      <div><h2 class="mono"><span>${pad(3 + (p.system ? 1 : 0) + (p.caseStudy ? 1 : 0))}</span> ${L('Role')}</h2><p>${esc(p.role)}</p><ul>${p.deliverables.map(d => `<li>${esc(d)}</li>`).join('')}</ul></div>
+      <div><h2 class="mono"><span>${pad(3 + (p.system ? 1 : 0) + (p.caseStudy ? 1 : 0))}</span> ${L('Role')}</h2>${p.role ? `<p>${esc(p.role)}</p>` : ''}<ul>${p.deliverables.map(d => `<li>${esc(d)}</li>`).join('')}</ul></div>
     </section>
 
     ${p.gallery.map((g, gi) => `
