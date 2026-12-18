@@ -59,7 +59,7 @@
     </section>` : ''}
 
     ${p.caseStudy ? (() => { const c = p.caseStudy; return `<section class="pcase" aria-label="Case study">
-      <h2 class="mono"><span>${pad(p.system ? 4 : 3)}</span> ${L('Case study')}</h2>
+      <h2 class="mono"><span>${pad(p.system ? 4 : 3)}</span> ${L('What the data changed')}</h2>
       <p class="pcase__title">${esc(c.title)}</p>
       <dl class="pcase__facts">${c.facts.map(f => `<div><dt class="mono">${esc(f.k)}</dt><dd>${esc(f.v)}</dd></div>`).join('')}</dl>
       <ol class="pcase__phases">${c.phases.map(ph => `<li class="${ph.wide ? 'is-wide' : ''}"><div class="pcase__body"><p class="mono pcase__tag">${esc(ph.tag)}</p><h3>${esc(ph.title)}</h3><p>${esc(ph.text)}</p>${ph.points ? `<ul>${ph.points.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}<p class="pcase__stat">${esc(ph.stat)}</p>${ph.demo ? `<a class="btn pcase__demo" href="${esc(ph.demo)}" target="_blank" rel="noopener">Try the clickable demo ${OUT}</a>` : ''}</div>${ph.media ? `<div class="pcase__media pcase__media--${ph.split ? 'split' : ph.media.length}">${ph.media.map(item).join('')}</div>` : ''}</li>`).join('')}</ol>

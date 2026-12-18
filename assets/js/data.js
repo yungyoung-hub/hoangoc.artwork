@@ -164,19 +164,12 @@ window.PROFILE = {
       client: 'Suntory PepsiCo Vietnam × Circle K',
       year: '2025',
       tags: ['UX research', 'UI design', 'A/B test'],
-      role: 'Graphic Designer across all three phases — turned drop-off data and user interviews into UX findings, redesigned the UI and CTA around them, designed every screen and state of the flow, and worked with AWING’s internal tech team on the A/B test, form logic and edge cases.',
-      deliverables: ['UX research — drop-off analysis & user survey insights', 'Phase 1 — launch banner & voucher flow', 'Phase 2 — redesigned banner & full flow (v1.3), A/B tested', 'Phase 3 — step guide, confirmation & FOMO pop-ups', 'Button colour codes & specs for the tech team', 'Campaign blog visuals'],
+      role: "",
+      deliverables: ["Analysed drop-off points and interview insights and turned them into UX findings.", "Redesigned the UI, CTA, the v1.3 flow, the step-by-step guide and the confirmation and FOMO pop-ups.", "Worked with the tech team on the A/B test, form logic, colour specs and edge cases.", "Made the launch banner and the visuals for the campaign wrap-up blog post."],
       links: [{ label: 'Read the Yuzu campaign blog', url: 'https://awing.vn/vi/media/news/voucher-tea-plus-tra-chanh-yuzu-circle-k' }],
-      challenge: 'AWING’s first sampling-delivery campaign: Suntory wanted free TEA+ bottles in students’ hands at Circle K stores in Hà Nội, Hải Phòng and Hưng Yên, claimed through the Wi-Fi login page. Success was counted in bottles picked up in store, not in clicks, with 80% of voucher holders expected to redeem.',
-      keyMessage: 'Free TEA+, right now, at the store next to you.',
-      approach: 'The biggest win in this campaign came from UX research, not from a new visual. A sampling ad is judged at the till, so I treated the banner as the first step of a real-world journey and used the data to find where people dropped out. Phase 1 stalled at 46% redemption. In phase 2 we called the people who had dropped out, and their answers became UX findings: they feared hassle, wanted the reward right away and read only short, urgent words. I changed the UI around those findings, free, now, here, one green button, phone number first, a screenshot reminder, and A/B tested it against the original until the client switched. Phase 3 took the research further with a cross-team session, ruled out one hypothesis with data, and fixed what remained with clearer steps and pop-ups for mis-taps and skips.',
-      system: [
-        { t: 'Data signal', d: 'Phase 1: 6% voucher take-up and 46% redemption, against an expected 80%.' },
-        { t: 'UX research', d: 'From a quick-call survey of users who dropped out: people fear hassle, want to use a reward right away and only read short, urgent words.' },
-        { t: 'UI changes', d: 'The bottle and “free” first, one green button, and short words that answer the doubt: “Miễn phí”, “Ngay”, “Tại đây”, “Chỉ 30s”.' },
-        { t: 'Flow & states', d: 'Progressive form, a two-step guide, a screenshot check, and screens for out of stock, duplicate numbers and code errors.' },
-        { t: 'Pop-ups', d: 'A confirmation pop-up against mis-taps, and a FOMO pop-up for anyone about to skip the voucher.' }
-      ],
+      challenge: "AWING’s first sampling campaign: getting free bottles of TEA+ to students at Circle K stores (Hà Nội, Hải Phòng, Hưng Yên) through Wi-Fi. Success was measured by bottles actually redeemed at the counter, with 80% of voucher holders expected to redeem.",
+      keyMessage: "Free TEA+, right now, at the store next to you.",
+      approach: "Rather than just polishing the visuals, I treated the Wi-Fi ad as the first step of a real-world journey and used data to untie the knot at each touchpoint. From interviews with people who dropped out to A/B tests across three phases, the common direction was to cut every barrier: make the benefit clear right away, streamline the flow and handle every edge state smoothly, so more people convert.",
       caseStudy: {
         title: 'From UX research to UI changes — Suntory TEA+ sampling on AWING Ads',
         facts: [
@@ -188,20 +181,20 @@ window.PROFILE = {
           { k: 'Expected', v: '80% of voucher holders redeem' }
         ],
         phases: [
-          { tag: 'Phase 1 · TEA+ Ô Long', title: 'Launch, and the warning signs', wide: true,
+          { tag: "Phase 1 (TEA+ Ô Long)", title: 'Launch, and the warning signs', wide: true,
             text: 'The first banner put the form on the banner itself: name and phone before any reward was shown, then a barcode voucher with long terms, and the programme details on a separate blog page. On paper it was complete. In practice only 6% of users took a voucher, and fewer than half of them redeemed it.',
             points: ['Form before reward, long terms, details on a separate blog', '6% voucher take-up', '46% redemption, against an expected 80%'],
-            stat: '6% voucher take-up · 46% redemption, against an 80% target',
+            stat: "6% voucher take-up · 46% redemption (below the 80% target).",
             media: [
               { type: 'phone', src: F(IA, 'olong-flow.mp4'), fit: 'screen', caption: 'Phase 1 flow' },
               { type: 'phone', img: F(IA, 'phase 1/02.jpg'), fit: 'screen', caption: 'Form before reward' },
               { type: 'phone', img: F(IA, 'phase 1/03.jpg'), fit: 'screen', caption: 'Barcode, long terms' },
               { type: 'phone', img: F(IA, 'phase 1/04.jpg'), fit: 'screen', caption: 'Details on a separate blog' }
             ] },
-          { tag: 'Phase 2 · UX research & UI redesign · TEA+ Ô Long Đào', title: 'Research the drop-off, change the UI, A/B test', wide: true,
+          { tag: "Phase 2 (TEA+ Ô Long Đào)", title: 'Research the drop-off, change the UI, A/B test', wide: true,
             text: 'A quick-call survey of users who took a voucher but never redeemed it gave the reasons: they hadn’t screenshotted it, didn’t understand the programme and only left their details. The insight: people fear hassle, want to use a reward right away, and read only short, urgent calls to action. I redesigned the banner and flow around that, and it ran as an A/B test against the live banner.',
             points: ['Lead with “Miễn phí · Ngay · Tại đây · Chỉ 30s”', 'Bold layout, a clear colour hierarchy, one green button; small print made smaller', 'Progressive form: phone number first, the name field appears after 10 digits', 'A screenshot reminder before the user moves on', 'A/B tested side by side with the old banner'],
-            stat: 'Voucher take-up 6% → 20% (3×) · redemptions doubled · client switched fully to the new banner',
+            stat: "UI changes & A/B test → voucher take-up up 3× (6% to 20%), redemptions up 2×, and the client switched fully to the new version.",
             media: [
               { type: 'phone', src: F(IA, 'olong-dao-flow.mp4'), fit: 'screen', caption: 'Phase 2 flow' },
               { type: 'phone', img: F(IA, 'phase 2/02.jpg'), fit: 'screen', caption: 'Free · now · here · 30s' },
@@ -209,10 +202,10 @@ window.PROFILE = {
               { type: 'phone', img: F(IA, 'phase 2/05.jpg'), fit: 'screen', caption: 'Voucher & 2 steps' },
               { type: 'phone', img: F(IA, 'phase 2/06.jpg'), fit: 'screen', caption: 'Screenshot reminder' }
             ] },
-          { tag: 'Phase 3 · Deeper research · TEA+ Trà Chanh-Yuzu', title: 'Make every step feel simple', wide: true,
+          { tag: "Phase 3 (TEA+ Trà Chanh-Yuzu)", title: 'Make every step feel simple', wide: true,
             text: 'Half of voucher holders still didn’t redeem, and take-up was below target. This time a cross-team meeting looked for causes instead of a two-person review. One hypothesis, that women would claim more than men, was ruled out with demographic data. What remained: the content was clear but didn’t yet feel simple, and nothing protected users from tapping by mistake.',
             points: ['The claim-and-redeem steps shown plainly: “Chỉ 2 bước để nhận trà”', 'Two honest choices: “Nhận trà ngay” or “Chỉ kết nối Wi-Fi”', 'A confirmation pop-up so nobody leaves their details by mistake', 'A FOMO pop-up for anyone about to skip the voucher', 'A screenshot check: “Quay lại để chụp” or “Tôi đã chụp”'],
-            stat: 'Goal: 30–35% voucher take-up and up to 80% redemption',
+            stat: "Every step refined, plus pop-ups → aiming for 30–35% voucher take-up and 80% redemption.",
             media: [
               { type: 'phone', src: F(IA, 'yuzu.mp4'), fit: 'screen', caption: 'Phase 3 flow' },
               { type: 'phone', img: F(IA, 'phase 3/01.jpg'), fit: 'screen', caption: 'Two honest choices' },
@@ -221,13 +214,13 @@ window.PROFILE = {
               { type: 'phone', img: F(IA, 'phase 3/04.jpg'), fit: 'screen', caption: 'Screenshot check' }
             ] }
         ],
-        resultsNote: 'What the UX research changed',
+        resultsNote: "",
         results: [
-          { n: '3×', t: 'voucher take-up after the UI redesign, 6% → 20%' },
-          { n: '2×', t: 'redemptions — better-quality leads, not just more clicks' },
-          { n: '97%', t: 'of the redemption KPI delivered' },
-          { n: '84%', t: 'of impressions turned into an engagement' },
-          { n: '97%', t: 'share of voice on the network' }
+          { n: '3×', t: "Voucher take-up" },
+          { n: '2×', t: "Actual redemptions" },
+          { n: '97%', t: "Redemption KPI delivered" },
+          { n: '84%', t: "Impressions turned into engagement" },
+          { n: '97%', t: "Share of voice" }
         ],
         quote: 'The client rated the campaign a success against its redemption target and will run it again.'
       },
@@ -258,20 +251,14 @@ window.PROFILE = {
       extras: [{ face: 'ceil', img: F(TET, 'mockup-postcards.jpg'), ratio: 1.5 }],
       title: 'Mở hộp, Mở vị, Mở kết nối',
       kicker: 'Tết gift box · Wi-Fi interactive games',
-      client: 'AWING — Lunar New Year 2026',
+      client: "AWING (Lunar New Year 2026)",
       year: '2026',
       tags: ['Packaging', 'Print', 'Interactive ads'],
-      role: 'Graphic Designer — campaign line to print and screen: gift box and dieline, postcard set and four Wi-Fi mini-games.',
-      deliverables: ['Gift box & dieline', 'Postcard set', '4 interactive captive-portal games'],
-      challenge: 'Partner Tết gifts usually end up on a shelf. AWING wanted its gift to say something about the company: its Wi-Fi network reaches people in every region of Vietnam. The same story then had to run on that network for the millions of users logging in over Tết.',
-      approach: 'Tết food changes from region to region, and AWING’s coverage runs through all of them. I used regional cuisine as the map of the campaign: opening the box becomes a journey from the North through the Centre to the South, the same journey AWING’s network makes across the country. The line gives one action, opening, that repeats in the lid, the postcards and the tap-to-play games, and the galloping horse of the year carries the momentum.',
-      keyMessage: 'Mở hộp, Mở vị, Mở kết nối: from the North to the South, every taste of Tết, connected by AWING.',
-      system: [
-        { t: 'Gift box', d: 'The North-to-South story of Tết food, wrapped in red and cream with the horse in motion; opening it is the reveal.' },
-        { t: 'Postcards', d: 'The journey told card by card, each with a word of intention for the year.' },
-        { t: 'Wi-Fi mini-games', d: 'Đu xuân, Lì xì, Mã đáo and Đua ngựa về đích on the login page nationwide: one tap, then a lucky message before going online.' },
-        { t: 'Shared kit', d: 'One palette and one horse illustration, so the partner gift and the public game read as one campaign about connecting the country.' }
-      ],
+      role: "",
+      deliverables: ["Carried the campaign message across both physical pieces and interactive screens.", "Designed the gift box and built a production-ready dieline.", "Created a postcard set that follows the regional story.", "Designed 4 interactive mini-games on the Wi-Fi login page (Đu xuân, Lì xì, Mã đáo, Đua ngựa về đích)."],
+      challenge: "Tết gifts for partners usually end up on display and nothing more. AWING wanted its gift to tell its core story on its own: a Wi-Fi network that reaches every region of Vietnam, and then to carry that same spirit onto the login screens of millions of users throughout the Tết season.",
+      approach: "Instead of treating the gift and the digital campaign separately, I tied both to one storyline: Tết food from the North, the Centre and the South as a metaphor for AWING’s nationwide coverage. From the recurring action of “opening” to the horse of the new year and the red and cream palette, everything was kept consistent, so the gift box in a partner’s hands and the mini-games on the Wi-Fi screen speak the same language of connection.",
+      keyMessage: "Mở hộp, Mở vị, Mở kết nối: from the North to the South, every taste of Tết, connected by AWING.",
       wall: [
         { type: 'frame', img: F(TET, 'thumbnail.jpg'), ratio: 3 / 2 },
         { type: 'phone', src: F(TET, 'madao.mp4'), fit: 'screen' }

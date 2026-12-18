@@ -40,6 +40,7 @@ window.VI = {
     'One idea, every touchpoint': 'Một ý tưởng, mọi điểm chạm',
     'Case study — what the data changed': 'Case study: dữ liệu đã thay đổi điều gì',
     'Case study': 'Case study',
+    'What the data changed': 'Dữ liệu đã thay đổi điều gì',
     'Try the demo ↗': 'Thử bản demo ↗',
     'Role': 'Vai trò',
     'Next piece — ': 'Dự án tiếp theo, ',
@@ -169,19 +170,12 @@ window.VI = {
     'tea-plus-sampling': {
       kicker: 'Nghiên cứu UX · Thiết kế lại UI · A/B test',
       tags: ['Nghiên cứu UX', 'Thiết kế UI', 'A/B test'],
-      role: 'Graphic Designer xuyên suốt ba giai đoạn: biến dữ liệu rớt người dùng và phỏng vấn người dùng thành phát hiện UX, thiết kế lại UI và nút kêu gọi hành động dựa trên đó, thiết kế mọi màn hình và trạng thái của luồng, và làm việc với đội kỹ thuật nội bộ của AWING về A/B test, logic form và các trường hợp đặc biệt.',
-      deliverables: ['Nghiên cứu UX: phân tích điểm rớt và insight từ khảo sát người dùng', 'Giai đoạn 1: banner ra mắt và luồng nhận voucher', 'Giai đoạn 2: banner và toàn bộ luồng thiết kế lại (v1.3), có A/B test', 'Giai đoạn 3: hướng dẫn từng bước, pop-up xác nhận và pop-up FOMO', 'Mã màu nút và thông số cho đội kỹ thuật', 'Hình ảnh bài blog chiến dịch'],
+      role: "",
+      deliverables: ["Phân tích điểm rớt và insight phỏng vấn để chuyển hóa thành phát hiện UX.", "Thiết kế lại UI, CTA, luồng v1.3, hướng dẫn từng bước và pop-up xác nhận/FOMO.", "Phối hợp team tech về A/B test, logic form, thông số màu và các trường hợp đặc biệt.", "Làm banner ra mắt và hình ảnh cho bài blog tổng kết chiến dịch."],
       links: ['Đọc bài blog chiến dịch Yuzu'],
-      challenge: 'Chiến dịch sampling đầu tiên của AWING: Suntory muốn trao chai TEA+ miễn phí tận tay sinh viên tại các cửa hàng Circle K ở Hà Nội, Hải Phòng và Hưng Yên, nhận qua trang đăng nhập Wi-Fi. Thành công được tính bằng số chai được nhận tại cửa hàng, không phải số lượt bấm, với kỳ vọng 80% người có voucher sẽ đổi quà.',
-      keyMessage: 'TEA+ miễn phí, ngay bây giờ, ở cửa hàng ngay cạnh bạn.',
-      approach: 'Kết quả lớn nhất của chiến dịch đến từ nghiên cứu UX chứ không phải từ một hình ảnh mới. Quảng cáo sampling được đánh giá tại quầy thu ngân, nên tôi coi banner là bước đầu tiên của một hành trình ngoài đời thật và dùng dữ liệu để tìm xem người dùng bỏ cuộc ở đâu. Giai đoạn 1 dừng ở tỉ lệ đổi quà 46%. Ở giai đoạn 2, chúng tôi gọi điện cho những người đã bỏ dở, và câu trả lời của họ trở thành phát hiện UX: họ sợ phiền, muốn nhận quà ngay và chỉ đọc những chữ ngắn, gấp. Tôi thay đổi UI theo những phát hiện đó: miễn phí, ngay, tại đây, một nút xanh, số điện thoại trước, lời nhắc chụp màn hình, rồi A/B test với bản gốc cho đến khi khách hàng chuyển hẳn sang bản mới. Giai đoạn 3 đẩy nghiên cứu đi xa hơn với một buổi làm việc liên phòng ban, loại bỏ một giả thuyết bằng dữ liệu, và xử lý phần còn lại bằng các bước rõ hơn cùng pop-up cho trường hợp bấm nhầm và bỏ qua.',
-      system: [
-        { t: 'Tín hiệu từ dữ liệu', d: 'Giai đoạn 1: 6% nhận voucher và 46% đổi quà, so với kỳ vọng 80%.' },
-        { t: 'Nghiên cứu UX', d: 'Từ khảo sát gọi nhanh những người đã bỏ dở: người dùng sợ phiền, muốn dùng quà ngay và chỉ đọc những chữ ngắn, gấp.' },
-        { t: 'Thay đổi UI', d: 'Chai nước và chữ “miễn phí” lên trước, một nút xanh, và những chữ ngắn trả lời đúng nỗi băn khoăn: “Miễn phí”, “Ngay”, “Tại đây”, “Chỉ 30s”.' },
-        { t: 'Luồng và trạng thái', d: 'Form hiện dần, hướng dẫn hai bước, kiểm tra chụp màn hình, và các màn hình cho hết quà, trùng số điện thoại và lỗi mã.' },
-        { t: 'Pop-up', d: 'Pop-up xác nhận để tránh bấm nhầm, và pop-up FOMO cho người sắp bỏ qua voucher.' }
-      ],
+      challenge: "Chiến dịch sampling đầu tiên của AWING: đưa chai TEA+ miễn phí tới sinh viên tại Circle K (Hà Nội, Hải Phòng, Hưng Yên) qua Wi-Fi. Thành công đo bằng số chai đổi thực tế tại quầy, với kỳ vọng 80% người có voucher sẽ đổi quà.",
+      keyMessage: "TEA+ miễn phí, ngay bây giờ, ở cửa hàng ngay cạnh bạn.",
+      approach: "Thay vì chỉ làm đẹp phần nhìn, mình coi quảng cáo Wi-Fi là bước mở đầu của một hành trình ngoài đời thật và dùng dữ liệu để gỡ nút thắt ở từng điểm chạm. Từ phỏng vấn người bỏ dở đến A/B test qua ba giai đoạn, hướng đi chung là rút gọn mọi rào cản: làm rõ lợi ích ngay, tinh gọn luồng thao tác và xử lý mượt các trạng thái phát sinh để chuyển hóa hiệu quả hơn.",
       caseStudy: {
         title: 'Từ nghiên cứu UX đến thay đổi UI: chiến dịch sampling Suntory TEA+ trên AWING Ads',
         facts: [
@@ -193,26 +187,26 @@ window.VI = {
           { k: 'Kỳ vọng', v: '80% người có voucher đổi quà' }
         ],
         phases: [
-          { tag: 'Giai đoạn 1 · TEA+ Ô Long', title: 'Ra mắt, và những dấu hiệu cảnh báo',
+          { tag: "Giai đoạn 1 (TEA+ Ô Long)", title: 'Ra mắt, và những dấu hiệu cảnh báo',
             text: 'Banner đầu tiên đặt form ngay trên banner: tên và số điện thoại trước khi thấy quà, sau đó là voucher mã vạch kèm điều khoản dài, còn thể lệ nằm ở một trang blog riêng. Trên giấy thì đầy đủ. Thực tế chỉ 6% người dùng nhận voucher, và chưa tới một nửa trong số đó đổi quà.',
             points: ['Form trước quà, điều khoản dài, thể lệ ở blog riêng', '6% nhận voucher', '46% đổi quà, so với kỳ vọng 80%'],
-            stat: '6% nhận voucher · 46% đổi quà, so với mục tiêu 80%' },
-          { tag: 'Giai đoạn 2 · Nghiên cứu UX và thiết kế lại UI · TEA+ Ô Long Đào', title: 'Tìm hiểu điểm rớt, đổi UI, A/B test',
+            stat: "6% nhận voucher · 46% đổi quà (dưới kỳ vọng 80%)." },
+          { tag: "Giai đoạn 2 (TEA+ Ô Long Đào)", title: 'Tìm hiểu điểm rớt, đổi UI, A/B test',
             text: 'Khảo sát gọi nhanh những người đã nhận voucher nhưng không đổi quà cho ra lý do: họ không chụp màn hình, không hiểu chương trình và chỉ để lại thông tin. Insight: người dùng sợ phiền, muốn dùng quà ngay và chỉ đọc những lời kêu gọi ngắn, gấp. Tôi thiết kế lại banner và luồng xoay quanh insight đó, và chạy A/B test với banner đang chạy.',
             points: ['Mở đầu bằng “Miễn phí · Ngay · Tại đây · Chỉ 30s”', 'Bố cục đậm, thứ bậc màu rõ, một nút xanh; chữ nhỏ thu nhỏ hơn nữa', 'Form hiện dần: số điện thoại trước, ô tên hiện ra sau khi nhập đủ 10 số', 'Nhắc chụp màn hình trước khi người dùng đi tiếp', 'A/B test song song với banner cũ'],
-            stat: 'Tỉ lệ nhận voucher 6% → 20% (gấp 3) · lượt đổi quà tăng gấp đôi · khách hàng chuyển hẳn sang banner mới' },
-          { tag: 'Giai đoạn 3 · Nghiên cứu sâu hơn · TEA+ Trà Chanh-Yuzu', title: 'Làm cho từng bước đều thấy đơn giản',
+            stat: "Đổi UI & A/B test → voucher tăng 3× (6% lên 20%), lượt đổi quà tăng 2×, khách hàng chuyển hẳn sang bản mới." },
+          { tag: "Giai đoạn 3 (TEA+ Trà Chanh-Yuzu)", title: 'Làm cho từng bước đều thấy đơn giản',
             text: 'Một nửa người có voucher vẫn chưa đổi quà, và tỉ lệ nhận voucher còn dưới mục tiêu. Lần này một buổi họp liên phòng ban đi tìm nguyên nhân, thay cho việc hai người tự rà soát. Một giả thuyết, rằng nữ sẽ nhận quà nhiều hơn nam, đã bị loại bỏ bằng dữ liệu nhân khẩu học. Điều còn lại: nội dung đã rõ nhưng chưa tạo cảm giác đơn giản, và chưa có gì bảo vệ người dùng khỏi bấm nhầm.',
             points: ['Các bước nhận và đổi quà ghi rõ ràng: “Chỉ 2 bước để nhận trà”', 'Hai lựa chọn rõ ràng: “Nhận trà ngay” hoặc “Chỉ kết nối Wi-Fi”', 'Pop-up xác nhận để không ai để lại thông tin do bấm nhầm', 'Pop-up FOMO cho người sắp bỏ qua voucher', 'Kiểm tra chụp màn hình: “Quay lại để chụp” hoặc “Tôi đã chụp”'],
-            stat: 'Mục tiêu: 30–35% nhận voucher và tới 80% đổi quà' }
+            stat: "Tối ưu từng bước & pop-up → hướng tới 30–35% nhận voucher và 80% đổi quà." }
         ],
-        resultsNote: 'Nghiên cứu UX đã thay đổi điều gì',
+        resultsNote: "",
         results: [
-          { t: 'tỉ lệ nhận voucher sau khi thiết kế lại UI, từ 6% lên 20%' },
-          { t: 'lượt đổi quà: khách hàng tiềm năng chất lượng hơn, không chỉ nhiều lượt bấm hơn' },
-          { t: 'KPI đổi quà đã đạt' },
-          { t: 'lượt hiển thị chuyển thành tương tác' },
-          { t: 'thị phần hiển thị trên mạng lưới' }
+          { t: "Tỉ lệ nhận voucher" },
+          { t: "Lượt đổi quà thực tế" },
+          { t: "KPI đổi quà đạt được" },
+          { t: "Hiển thị thành tương tác" },
+          { t: "Thị phần hiển thị" }
         ],
         quote: 'Khách hàng đánh giá chiến dịch thành công so với mục tiêu đổi quà và sẽ chạy lại.'
       },
@@ -221,19 +215,13 @@ window.VI = {
 
     'mo-hop-mo-vi': {
       kicker: 'Hộp quà Tết · Game tương tác Wi-Fi',
-      client: 'AWING, Tết Nguyên đán 2026',
+      client: "AWING (Tết Nguyên đán 2026)",
       tags: ['Bao bì', 'Ấn phẩm in', 'Quảng cáo tương tác'],
-      role: 'Graphic Designer, đưa câu thông điệp chiến dịch lên ấn phẩm in và màn hình: hộp quà và dieline, bộ postcard và bốn mini-game Wi-Fi.',
-      deliverables: ['Hộp quà và dieline', 'Bộ postcard', '4 game tương tác trên trang đăng nhập Wi-Fi'],
-      challenge: 'Quà Tết gửi đối tác thường chỉ nằm trên kệ. AWING muốn món quà của mình nói được điều gì đó về công ty: mạng Wi-Fi của AWING phủ tới người dùng ở mọi vùng miền Việt Nam. Rồi cùng câu chuyện đó phải chạy trên chính mạng lưới ấy, tới hàng triệu người dùng đăng nhập trong dịp Tết.',
-      approach: 'Món ăn ngày Tết thay đổi theo từng vùng, và mạng lưới của AWING đi qua tất cả các vùng đó. Tôi dùng ẩm thực vùng miền làm tấm bản đồ của chiến dịch: mở hộp quà trở thành hành trình từ Bắc qua Trung vào Nam, đúng hành trình mạng lưới AWING đi khắp đất nước. Câu thông điệp đưa ra một hành động duy nhất, mở, lặp lại ở nắp hộp, trên postcard và trong các game chạm để chơi, còn chú ngựa phi nước đại của năm mới tạo đà cho cả chiến dịch.',
-      keyMessage: 'Mở hộp, Mở vị, Mở kết nối: từ Bắc vào Nam, mọi hương vị Tết, kết nối bởi AWING.',
-      system: [
-        { t: 'Hộp quà', d: 'Câu chuyện ẩm thực Tết từ Bắc vào Nam, bọc trong sắc đỏ và kem với chú ngựa đang phi; mở hộp chính là khoảnh khắc khám phá.' },
-        { t: 'Postcard', d: 'Hành trình kể qua từng tấm thiệp, mỗi tấm kèm một lời chúc cho năm mới.' },
-        { t: 'Mini-game Wi-Fi', d: 'Đu xuân, Lì xì, Mã đáo và Đua ngựa về đích trên trang đăng nhập khắp cả nước: chạm một lần, nhận lời chúc may mắn rồi mới lên mạng.' },
-        { t: 'Bộ nhận diện chung', d: 'Một bảng màu và một hình minh họa ngựa, để quà đối tác và game công chúng đọc như cùng một chiến dịch về kết nối đất nước.' }
-      ],
+      role: "",
+      deliverables: ["Chuyển hóa thông điệp chiến dịch lên cả ấn phẩm vật lý lẫn màn hình tương tác.", "Thiết kế hộp quà và dựng dieline chuẩn sản xuất.", "Thực hiện bộ postcard đồng bộ câu chuyện vùng miền.", "Thiết kế 4 mini-game tương tác trên trang đăng nhập Wi-Fi (Đu xuân, Lì xì, Mã đáo, Đua ngựa về đích)."],
+      challenge: "Quà Tết biếu đối tác thường chỉ dừng lại ở việc trưng bày. AWING muốn món quà tự kể được câu chuyện cốt lõi: mạng Wi-Fi phủ khắp các vùng miền Việt Nam, rồi mang đúng tinh thần ấy lên màn hình đăng nhập của hàng triệu người dùng suốt mùa Tết.",
+      approach: "Thay vì tách rời quà tặng và truyền thông số, mình kết nối cả hai trên cùng một mạch chuyện: dùng ẩm thực Tết Bắc, Trung, Nam làm phép ẩn dụ cho độ phủ toàn quốc của AWING. Từ hành động “mở” xuyên suốt, hình ảnh chú ngựa năm mới đến bảng màu đỏ và kem đều được đồng bộ nhất quán, để hộp quà trên tay đối tác lẫn mini-game trên màn hình Wi-Fi đều nói chung một ngôn ngữ kết nối.",
+      keyMessage: "Mở hộp, Mở vị, Mở kết nối: từ Bắc vào Nam, mọi hương vị Tết, kết nối bởi AWING.",
       galleryTitles: ['Mini-game tương tác', 'Bao bì và ấn phẩm in']
     },
 
