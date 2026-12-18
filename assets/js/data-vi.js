@@ -240,17 +240,11 @@ window.VI = {
       title: 'Lễ ký kết AWING × NTT e-Asia',
       kicker: 'Nhận diện sự kiện · Ấn phẩm in',
       tags: ['Sự kiện', 'Backdrop sân khấu', 'Ấn phẩm văn phòng'],
-      role: 'Graphic Designer, làm nhận diện sự kiện trên backdrop sân khấu, phối cảnh sân khấu 3D, standee, thư mời, chương trình và thiệp cảm ơn.',
-      deliverables: ['Backdrop sân khấu và phối cảnh 3D', 'Standee đón khách', 'Thư mời, chương trình và thiệp cảm ơn'],
-      challenge: 'Lễ ký kết đầu tư chiến lược giữa một công ty adtech Việt Nam và một tập đoàn Nhật Bản mang tính trang trọng và song ngữ, và cả hai bên đều để ý từng chi tiết. Ấn phẩm phải tạo cảm giác điềm tĩnh và đáng tin, cả trên sân khấu lẫn khi cầm trên tay.',
-      approach: 'Thông điệp cần sự cân bằng hơn là trang trí. Hai logo đặt ngang hàng trên nền gradient xanh nhẹ, và một đường chân trời nối các công trình biểu tượng của Hà Nội với một thành phố hiện đại, để mối hợp tác được vẽ thành một đường liền. Đường chân trời đó là sợi chỉ khách mời đi theo, từ thư mời tới sân khấu rồi tới thiệp cảm ơn.',
-      keyMessage: 'Hai công ty, một chân trời.',
-      system: [
-        { t: 'Backdrop sân khấu', d: 'Đường chân trời trải hết chiều ngang, hai logo đặt giữa và ngang hàng.' },
-        { t: 'Phối cảnh sân khấu 3D', d: 'Backdrop, bục phát biểu và bàn ký được lên phối cảnh 3D trước khi thi công.' },
-        { t: 'Standee đón khách', d: 'Đường chân trời ngang tầm mắt chào khách ngay ở cửa.' },
-        { t: 'Thư mời, chương trình và thiệp cảm ơn', d: 'Cùng đường chân trời trên tay khách, để câu chuyện bắt đầu trước sự kiện và khép lại sau đó.' }
-      ],
+      role: "",
+      deliverables: ["Xây dựng KV sự kiện đồng bộ từ không gian lớn đến ấn phẩm cầm tay.", "Thiết kế backdrop sân khấu và lên phối cảnh 3D (backdrop, bục phát biểu, bàn ký) trước khi thi công.", "Thiết kế standee đón khách, thư mời, chương trình (agenda) và thiệp cảm ơn."],
+      challenge: "Lễ ký kết đầu tư chiến lược giữa một công ty adtech Việt Nam và một tập đoàn Nhật Bản đòi hỏi sự trang trọng, chuẩn mực song ngữ và chỉn chu đến từng chi tiết nhỏ. Phần nhìn cần mang lại cảm giác điềm tĩnh và đáng tin, dù xuất hiện trên sân khấu lớn hay khi khách mời cầm trực tiếp trên tay.",
+      approach: "Thay vì trang trí cầu kỳ, mình chọn sự cân bằng và tiết chế. Hai logo đặt ngang hàng trên nền gradient xanh dịu mắt, nối liền bằng một đường chân trời giao thoa giữa các công trình biểu tượng của Hà Nội và Tokyo. Hình ảnh ấy trở thành sợi chỉ đỏ xuyên suốt hành trình của khách mời: từ thư mời trước sự kiện, không gian sân khấu cho đến tấm thiệp cảm ơn khi ra về.",
+      keyMessage: "Hai công ty, một chân trời.",
       galleryTitles: ['Ấn phẩm buổi lễ', 'Trong ngày sự kiện']
     },
 

@@ -309,17 +309,11 @@ window.PROFILE = {
       client: 'AWING & NTT e-Asia',
       year: '2024',
       tags: ['Event', 'Stage backdrop', 'Stationery'],
-      role: 'Graphic Designer — event identity across stage backdrop, 3D stage plan, standees, invitation, programme and thank-you card.',
-      deliverables: ['Stage backdrop & 3D stage plan', 'Welcome standees', 'Invitation, programme & thank-you card'],
-      challenge: 'A strategic-investment signing between a Vietnamese ad-tech company and a Japanese group is formal and bilingual, and both sides read every detail. The materials had to feel calm and credible on stage and in hand.',
-      approach: 'The message needed balance more than decoration. Both logos sit on equal footing over a soft blue gradient, and one skyline joins Hanoi landmarks with a modern city, so the partnership is drawn as a single line. That skyline is the thread guests follow from the invitation to the stage to the thank-you card.',
-      keyMessage: 'Two companies, one horizon.',
-      system: [
-        { t: 'Stage backdrop', d: 'Skyline across the full width, the two logos centred and equal.' },
-        { t: '3D stage plan', d: 'Backdrop, podium and signing table planned in 3D before anything was built.' },
-        { t: 'Welcome standees', d: 'The skyline at eye level to greet guests at the door.' },
-        { t: 'Invitation, programme & thank-you card', d: 'The same skyline in hand, so the story starts before the event and ends after it.' }
-      ],
+      role: "",
+      deliverables: ["Built the event key visual, consistent from the large spaces down to the printed pieces in hand.", "Designed the stage backdrop and planned it in 3D (backdrop, podium, signing table) before it was built.", "Designed the welcome standees, invitation, programme (agenda) and thank-you card."],
+      challenge: "A strategic investment signing between a Vietnamese adtech company and a Japanese group calls for formality, proper bilingual standards and care down to the smallest detail. The visuals had to feel calm and trustworthy, whether on the big stage or in a guest’s hands.",
+      approach: "Instead of elaborate decoration, I chose balance and restraint. The two logos sit side by side on a soft blue gradient, joined by a skyline where landmarks of Hanoi and Tokyo meet. That image became the common thread of the guest’s journey: from the invitation before the event and the stage on the day to the thank-you card on the way out.",
+      keyMessage: "Two companies, one horizon.",
       wall: [
         { type: 'frame', img: F(NTT, 'event-2.jpg'), ratio: 2200 / 1467 },
         { type: 'frame', img: F(NTT, 'mockup-stationery.jpg'), ratio: 1.6 }
