@@ -145,13 +145,20 @@
   const cap = buildShell();
 
   /* ================= Media helpers ================= */
-  const loader = new T.TextureLoader();
   const videos = new Map();     // src -> {el, tex}
   window.__galleryVideos = videos; // debug handle
   const pieceMats = [];         // materials that fade in after intro
+  // Room images wait until the portrait (the first thing on screen) has arrived,
+  // so it does not share the connection with ~70 other files.
+  const queued = []; let mediaOn = false;
+  const later = fn => (mediaOn ? fn() : queued.push(fn));
+  function startMedia() { if (mediaOn) return; mediaOn = true; queued.splice(0).forEach(fn => fn()); }
+  setTimeout(startMedia, 2500);   // safety net if the portrait is slow or fails
+  const imgLoader = new T.ImageLoader();
   function imgTex(src) {
-    const t = loader.load(url(src));
+    const t = new T.Texture();
     t.colorSpace = T.SRGBColorSpace; t.anisotropy = 4;
+    later(() => imgLoader.load(url(src), im => { t.image = im; t.needsUpdate = true; }));
     return t;
   }
   function vidTex(src) {
@@ -208,7 +215,7 @@
       if (p.fit === 'scroll' && p.img) {
         // long mobile screenshot: show one screen's worth and glide down the page
         const tex = screen.material.map; tex.wrapT = T.ClampToEdgeWrapping;
-        const im = new Image(); im.src = url(p.img);
+        const im = new Image(); later(() => { im.src = url(p.img); });
         im.onload = () => { const frac = Math.min(1, (sh / sw) * im.width / im.height); scrollers.push({ tex, frac }); tex.repeat.set(1, frac); tex.offset.y = 1 - frac; };
       }
       const data = p.src && M.touches[p.src];
@@ -236,7 +243,7 @@
       scr.position.set(0, -h / 2 + pad + sh / 2, 0.003);
       if (p.scroll && p.img) {
         const tex = mat.map; tex.wrapT = T.ClampToEdgeWrapping;
-        const im = new Image(); im.src = url(p.img);
+        const im = new Image(); later(() => { im.src = url(p.img); });
         im.onload = () => { const frac = Math.min(1, ((w - pad * 2) / sh) ** -1 * im.width / im.height); scrollers.push({ tex, frac }); tex.repeat.set(1, frac); tex.offset.y = 1 - frac; };
       }
       const neck = new T.Mesh(new T.PlaneGeometry(w * 0.14, w * 0.09), solidMat(0xa9a6a1));
@@ -418,7 +425,9 @@
       P.plane.position.x = (P.x0 + P.x1) / 2;
       root.add(P.plane);
       P.ready = true;
+      startMedia();
     };
+    im.onerror = startMedia;
     im.src = url(PR.portrait);
 
     const _pl = new T.Plane(), _n = new T.Vector3(), _hit = new T.Vector3();
@@ -529,7 +538,7 @@
       const mesh = new T.Mesh(g, mat); mesh.renderOrder = -1; mesh.frustumCulled = false;
       scene.add(mesh);
     };
-    im.src = url(wp.img);
+    later(() => { im.src = url(wp.img); });
     wallpapers.push(mat);
   }
 

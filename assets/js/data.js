@@ -12,7 +12,7 @@ window.PROFILE = {
   email: 'ngochn271099@gmail.com',
   phone: '0934 238 188',
   phoneRaw: '+84934238188',
-  portrait: '1.info/86d5c36b-0e76-459d-a7f4-4ebdddc5edf9.png',
+  portrait: '1.info/portrait.jpg',
   intro: 'Nine rooms, one way of working: read the brief, find the one message that matters, then build a system that carries it to every touchpoint.',
   // shown when the portrait is clicked (from the intro site)
   headline: "Creative Designer",

@@ -490,7 +490,7 @@ window.MEDIA = {
  "files": {
   ".claude": [],
   "1.info": [
-   "1.info/86d5c36b-0e76-459d-a7f4-4ebdddc5edf9.png"
+   "1.info/portrait.jpg"
   ],
   "2. AWING Brand Guideline": [
    "2. AWING Brand Guideline/v3-01.jpg",
