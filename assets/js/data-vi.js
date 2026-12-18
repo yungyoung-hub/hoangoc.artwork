@@ -276,20 +276,13 @@ window.VI = {
     'on-media-channel': {
       title: 'Kênh On-media của AWING',
       kicker: 'Định hướng thương hiệu · Social và kênh sở hữu',
-      client: 'AWING: Facebook, LinkedIn, Zalo OA, blog trên website',
-      tags: ['Định hướng thương hiệu', 'Social', 'Hệ thống nội dung'],
-      role: 'Graphic Designer, định hướng hình ảnh cho các kênh sở hữu của AWING (Facebook, LinkedIn, Zalo OA và blog trên website), giữ mọi bài đăng đúng brand guideline; làm template, các series giải thích sản phẩm và bài motion.',
-      deliverables: ['Series ra mắt sản phẩm', 'Teaser ra mắt và bài motion', 'Template cho Facebook, LinkedIn, Zalo OA và blog', 'Bức tường nội dung social'],
-      challenge: 'AWING đăng bài trên Facebook, LinkedIn, Zalo OA và blog website, mỗi kênh một định dạng và một kiểu người đọc. Khi AWING ra mắt sản phẩm mới, mỗi lần ra mắt phải được giải thích rõ ràng giữa newsfeed đông đúc, trong khi thương hiệu vẫn phải trông như một công ty trên mọi kênh.',
-      approach: 'Sự nhất quán giữa các kênh đến từ quy tắc, không phải từ việc copy một bài đi khắp nơi. Tôi dựng diện mạo kênh trên brand guideline và cho các đợt ra mắt sản phẩm một thế giới hình ảnh chung: bầu trời gradient xanh, mỗi bài nói một ý duy nhất và một màn hình điện thoại thật cho thấy quảng cáo đang làm đúng điều đó. Quảng cáo theo thời tiết là một trong những đợt ra mắt đó; cùng một khung mang mọi sản phẩm mới. Một hệ thống màu đỏ riêng dành cho tin tức và số liệu, còn các vòng motion ngắn cho thấy từng sản phẩm hoạt động chỉ trong vài giây.',
-      keyMessage: 'Mỗi lần AWING ra mắt, giải thích từng ý một cho rõ, trong một diện mạo dễ nhận ra.',
-      system: [
-        { t: 'Quy tắc kênh', d: 'Một bộ template điều chỉnh theo từng nền tảng: Facebook, LinkedIn, Zalo OA và ảnh bìa blog, tất cả dựng trên brand guideline ở Phòng 01.' },
-        { t: 'Series ra mắt sản phẩm', d: 'Mỗi bài một ý trong thế giới bầu trời xanh, màn hình điện thoại làm bằng chứng; quảng cáo theo thời tiết là một trong nhiều đợt ra mắt.' },
-        { t: 'Thông báo và số liệu', d: 'Một hệ thống màu đỏ riêng, để tin tức không bị nhầm với bài giải thích sản phẩm.' },
-        { t: 'Vòng motion', d: 'Mỗi sản phẩm được cho thấy đang hoạt động trong một vòng lặp ngắn.' },
-        { t: 'Bức tường nội dung', d: 'Đặt cạnh nhau, mọi bài đăng đọc như một kênh duy nhất.' }
-      ],
+      client: "AWING (Facebook, LinkedIn, Zalo OA, blog website)",
+      tags: ["Brand Direction", "Social System", "Content Template"],
+      role: "",
+      deliverables: ["Định hướng phần nhìn (Visual Direction) xuyên suốt các kênh sở hữu của AWING, đảm bảo mọi ấn phẩm đều bám sát brand guideline.", "Xây dựng bộ template linh hoạt cho Facebook, LinkedIn, Zalo OA và blog để team Marketing dễ dàng ứng dụng và giữ đồng bộ lâu dài.", "Trực tiếp thiết kế key visual, series ra mắt sản phẩm, teaser và các định dạng motion ngắn."],
+      challenge: "AWING phủ sóng trên Facebook, LinkedIn, Zalo OA và blog website, mỗi kênh một format, một nhóm độc giả và một hành vi lướt feed khác nhau.",
+      approach: "Sự đồng bộ đa kênh không đến từ việc copy-paste một tấm ảnh đi khắp nơi, mà nằm ở hệ thống quy tắc thiết kế (design system) bám sát brand guideline.",
+      keyMessage: "Giúp sản phẩm AdTech phức tạp trở nên dễ hiểu, dễ nhớ, và nhìn đâu cũng nhận ra AWING.",
       galleryTitles: ['Bài motion', 'Series ra mắt sản phẩm', 'Bức tường nội dung']
     }
   }

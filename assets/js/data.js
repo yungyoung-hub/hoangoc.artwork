@@ -390,21 +390,14 @@ window.PROFILE = {
       extras: [{ face: 'ceil', src: F(OMC, 'weather ads 1.mp4'), ratio: 1 }, { face: 'floor', img: F(OMC, '785146436_1687087582809009_3933468483149382995_n.jpg'), ratio: 1 }],
       title: 'AWING On-media Channel',
       kicker: 'Brand direction · Social & owned media',
-      client: 'AWING — Facebook, LinkedIn, Zalo OA, website blog',
+      client: "AWING (Facebook, LinkedIn, Zalo OA, website blog)",
       year: '2025 – 2026',
-      tags: ['Brand direction', 'Social', 'Content system'],
-      role: 'Graphic Designer — visual direction for AWING’s owned channels (Facebook, LinkedIn, Zalo OA and the website blog), keeping every post on the brand guideline; templates, explainer series and motion posts.',
-      deliverables: ['Product launch series', 'Launch teasers & motion posts', 'Templates for Facebook, LinkedIn, Zalo OA & blog', 'Social content wall'],
-      challenge: 'AWING publishes on Facebook, LinkedIn, Zalo OA and its website blog, each with its own format and reader. As AWING launched new products, each launch had to be explained clearly in crowded feeds while the brand still looked like one company on every channel.',
-      approach: 'Consistency across channels comes from rules, not from copying one post everywhere. I built the channel look on the brand guideline and gave product launches one visual world: a blue gradient sky where each post makes a single point and a real phone screen shows the ad doing it. Weather-based ads were one of those launches; the same frame carries every new product. A separate red system handles news and numbers, and short motion loops show each product working in a few seconds.',
-      keyMessage: 'Every AWING launch, explained one clear idea at a time, in one recognisable look.',
-      system: [
-        { t: 'Channel rules', d: 'One set of templates adapted per platform: Facebook, LinkedIn, Zalo OA and blog covers, all built on the brand guideline from Room 01.' },
-        { t: 'Product launch series', d: 'One idea per post in the blue sky world, with the phone screen as proof; weather-based ads is one launch among several.' },
-        { t: 'Announcements & numbers', d: 'A separate red system, so news never gets mistaken for an explainer.' },
-        { t: 'Motion loops', d: 'Each product shown working in a short loop.' },
-        { t: 'Content wall', d: 'Seen together, every post reads as one channel.' }
-      ],
+      tags: ["Brand direction", "Social system", "Content template"],
+      role: "",
+      deliverables: ["Set the visual direction across AWING’s owned channels, making sure every piece follows the brand guideline.", "Built flexible templates for Facebook, LinkedIn, Zalo OA and the blog, so the marketing team can apply them easily and stay consistent over time.", "Personally designed key visuals, product launch series, teasers and short motion formats."],
+      challenge: "AWING is present on Facebook, LinkedIn, Zalo OA and its website blog, each channel with its own format, its own readers and its own way of scrolling the feed.",
+      approach: "Consistency across channels doesn’t come from copy-pasting one image everywhere; it comes from a set of design rules (a design system) built closely on the brand guideline.",
+      keyMessage: "Making complex adtech products easy to understand and remember, and recognisably AWING wherever you look.",
       wall: [
         { type: 'frame', src: F(OMC, 'weather ads 1.mp4'), ratio: 1 },
         { type: 'frame', img: F(OMC, '777327862_1680666336784467_8691854386663964621_n.jpg'), ratio: 1638 / 2048 }
