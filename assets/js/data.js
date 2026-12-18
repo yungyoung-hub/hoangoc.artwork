@@ -275,6 +275,60 @@ window.PROFILE = {
       ]
     },
     {
+      id: 'ads-motion',
+      accent: '#ffb020',
+      scene: 'tunnel',
+      tunnel: motionFiles.map(p => ({ src: p, ratio: motionRatio(p) })),
+      extras: [],
+      title: 'Ads Motion',
+      kicker: 'Motion design · Display ads',
+      client: 'CGV · Coca-Cola · Samsung · Vinhomes · Geely · Grab & more',
+      year: '2022 – 2026',
+      tags: ['Motion', 'Display', '30+ brands'],
+      role: "",
+      deliverables: ["Storyboarded, laid out, animated and exported each ad to the Wi-Fi ad format standard.", "Produced motion display ads that follow each brand’s brief and identity.", "Optimized sizes and file weight limits and delivered complete versions ready for the demo page."],
+      challenge: "A Wi-Fi display ad gets only about 6 seconds on a small screen, usually with the sound completely off. In that very short window, each ad still has to deliver the brand name, the offer and the call to action in full, for more than 30 brands, each with its own guidelines.",
+      approach: "Each brand keeps its own identity, while I lock the underlying structure firmly in place. I storyboard in 3 clear beats (hook, product, action) and settle on the one thing the viewer must remember before starting to animate. Motion is not there to show off; it leads the viewer’s eye straight to the point.",
+      keyMessage: "Six seconds, sound off: the brand, the offer and the action still have to reach the viewer.",
+      wall: [
+        { type: 'phone', src: F(MOT, 'Sprite.mp4'), fit: 'portal', ratio: 600 / 860 },
+        { type: 'phone', src: F(MOT, 'Coke_Bàn ăn vượt thời gian.mp4'), fit: 'portal', ratio: 600 / 860 }
+      ],
+      gallery: [
+        { title: 'On device', layout: 'phones', items: [
+          ['Coke_Bàn ăn vượt thời gian.mp4', 'Coca-Cola'], ['Samsung_Galaxy Fold 5.mp4', 'Samsung'], ['CGV_Liên minh siêu thú.mp4', 'CGV'],
+          ['EX2_2.mp4', 'Geely EX2'], ['MIK cityon_1.mp4', 'MIK Group']
+        ].map(([n, c]) => ({ type: 'phone', src: F(MOT, n), fit: 'portal', ratio: 600 / 860, caption: c })) },
+        { title: 'All motion ads', layout: 'motion', items: motionFiles.map(p => ({ type: 'frame', src: p, ratio: motionRatio(p) })) }
+      ]
+    },
+    {
+      id: 'on-media-channel',
+      accent: '#2f80ff',
+      scene: 'columns',
+      columns: { img: F(OMC, 'AWING business wall.jpg'), cols: 6, rows: 7, w: 1306, h: 1522 },
+      extras: [{ face: 'ceil', src: F(OMC, 'weather ads 1.mp4'), ratio: 1 }, { face: 'floor', img: F(OMC, '785146436_1687087582809009_3933468483149382995_n.jpg'), ratio: 1 }],
+      title: 'AWING On-media Channel',
+      kicker: 'Brand direction · Social & owned media',
+      client: "AWING (Facebook, LinkedIn, Zalo OA, website blog)",
+      year: '2025 – 2026',
+      tags: ["Brand direction", "Social system", "Content template"],
+      role: "",
+      deliverables: ["Set the visual direction across AWING’s owned channels, making sure every piece follows the brand guideline.", "Built flexible templates for Facebook, LinkedIn, Zalo OA and the blog, so the marketing team can apply them easily and stay consistent over time.", "Personally designed key visuals, product launch series, teasers and short motion formats."],
+      challenge: "AWING is present on Facebook, LinkedIn, Zalo OA and its website blog, each channel with its own format, its own readers and its own way of scrolling the feed.",
+      approach: "Consistency across channels doesn’t come from copy-pasting one image everywhere; it comes from a set of design rules (a design system) built closely on the brand guideline.",
+      keyMessage: "Making complex adtech products easy to understand and remember, and recognisably AWING wherever you look.",
+      wall: [
+        { type: 'frame', src: F(OMC, 'weather ads 1.mp4'), ratio: 1 },
+        { type: 'frame', img: F(OMC, '777327862_1680666336784467_8691854386663964621_n.jpg'), ratio: 1638 / 2048 }
+      ],
+      gallery: [
+        { title: 'Motion posts', layout: 'grid-2', items: all(OMC, '.mp4').map(p => ({ type: 'frame', src: p, ratio: 1 })) },
+        { title: 'Product launch series', layout: 'masonry', items: all(OMC, '.jpg').filter(p => !/business wall/.test(p)).map(p => ({ type: 'frame', img: p })) },
+        { title: 'Content wall', layout: 'single', items: [{ type: 'frame', img: F(OMC, 'AWING business wall.jpg') }] }
+      ]
+    },
+    {
       id: 'interactive-ads',
       accent: '#ff7ab6',
       extras: [],
@@ -352,60 +406,6 @@ window.PROFILE = {
           { type: 'frame', img: F(MMA, 'dab1ae7e-fccc-4126-b1cc-615acd45861c.png'), ratio: 1536 / 1024 },
           { type: 'frame', img: F(MMA, 'brochure.png'), ratio: 1754 / 1241 }
         ] }
-      ]
-    },
-    {
-      id: 'ads-motion',
-      accent: '#ffb020',
-      scene: 'tunnel',
-      tunnel: motionFiles.map(p => ({ src: p, ratio: motionRatio(p) })),
-      extras: [],
-      title: 'Ads Motion',
-      kicker: 'Motion design · Display ads',
-      client: 'CGV · Coca-Cola · Samsung · Vinhomes · Geely · Grab & more',
-      year: '2022 – 2026',
-      tags: ['Motion', 'Display', '30+ brands'],
-      role: "",
-      deliverables: ["Storyboarded, laid out, animated and exported each ad to the Wi-Fi ad format standard.", "Produced motion display ads that follow each brand’s brief and identity.", "Optimized sizes and file weight limits and delivered complete versions ready for the demo page."],
-      challenge: "A Wi-Fi display ad gets only about 6 seconds on a small screen, usually with the sound completely off. In that very short window, each ad still has to deliver the brand name, the offer and the call to action in full, for more than 30 brands, each with its own guidelines.",
-      approach: "Each brand keeps its own identity, while I lock the underlying structure firmly in place. I storyboard in 3 clear beats (hook, product, action) and settle on the one thing the viewer must remember before starting to animate. Motion is not there to show off; it leads the viewer’s eye straight to the point.",
-      keyMessage: "Six seconds, sound off: the brand, the offer and the action still have to reach the viewer.",
-      wall: [
-        { type: 'phone', src: F(MOT, 'Sprite.mp4'), fit: 'portal', ratio: 600 / 860 },
-        { type: 'phone', src: F(MOT, 'Coke_Bàn ăn vượt thời gian.mp4'), fit: 'portal', ratio: 600 / 860 }
-      ],
-      gallery: [
-        { title: 'On device', layout: 'phones', items: [
-          ['Coke_Bàn ăn vượt thời gian.mp4', 'Coca-Cola'], ['Samsung_Galaxy Fold 5.mp4', 'Samsung'], ['CGV_Liên minh siêu thú.mp4', 'CGV'],
-          ['EX2_2.mp4', 'Geely EX2'], ['MIK cityon_1.mp4', 'MIK Group']
-        ].map(([n, c]) => ({ type: 'phone', src: F(MOT, n), fit: 'portal', ratio: 600 / 860, caption: c })) },
-        { title: 'All motion ads', layout: 'motion', items: motionFiles.map(p => ({ type: 'frame', src: p, ratio: motionRatio(p) })) }
-      ]
-    },
-    {
-      id: 'on-media-channel',
-      accent: '#2f80ff',
-      scene: 'columns',
-      columns: { img: F(OMC, 'AWING business wall.jpg'), cols: 6, rows: 7, w: 1306, h: 1522 },
-      extras: [{ face: 'ceil', src: F(OMC, 'weather ads 1.mp4'), ratio: 1 }, { face: 'floor', img: F(OMC, '785146436_1687087582809009_3933468483149382995_n.jpg'), ratio: 1 }],
-      title: 'AWING On-media Channel',
-      kicker: 'Brand direction · Social & owned media',
-      client: "AWING (Facebook, LinkedIn, Zalo OA, website blog)",
-      year: '2025 – 2026',
-      tags: ["Brand direction", "Social system", "Content template"],
-      role: "",
-      deliverables: ["Set the visual direction across AWING’s owned channels, making sure every piece follows the brand guideline.", "Built flexible templates for Facebook, LinkedIn, Zalo OA and the blog, so the marketing team can apply them easily and stay consistent over time.", "Personally designed key visuals, product launch series, teasers and short motion formats."],
-      challenge: "AWING is present on Facebook, LinkedIn, Zalo OA and its website blog, each channel with its own format, its own readers and its own way of scrolling the feed.",
-      approach: "Consistency across channels doesn’t come from copy-pasting one image everywhere; it comes from a set of design rules (a design system) built closely on the brand guideline.",
-      keyMessage: "Making complex adtech products easy to understand and remember, and recognisably AWING wherever you look.",
-      wall: [
-        { type: 'frame', src: F(OMC, 'weather ads 1.mp4'), ratio: 1 },
-        { type: 'frame', img: F(OMC, '777327862_1680666336784467_8691854386663964621_n.jpg'), ratio: 1638 / 2048 }
-      ],
-      gallery: [
-        { title: 'Motion posts', layout: 'grid-2', items: all(OMC, '.mp4').map(p => ({ type: 'frame', src: p, ratio: 1 })) },
-        { title: 'Product launch series', layout: 'masonry', items: all(OMC, '.jpg').filter(p => !/business wall/.test(p)).map(p => ({ type: 'frame', img: p })) },
-        { title: 'Content wall', layout: 'single', items: [{ type: 'frame', img: F(OMC, 'AWING business wall.jpg') }] }
       ]
     }
   ];
