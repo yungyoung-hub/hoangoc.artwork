@@ -253,17 +253,11 @@ window.VI = {
       kicker: 'Thiết kế gian hàng · Triển lãm và hội thảo công nghệ',
       client: 'AWING tại MMA Vietnam',
       tags: ['Gian hàng', '3D', 'Brochure'],
-      role: 'Graphic Designer, làm ý tưởng và phối cảnh 3D gian hàng ngân sách thấp, tận dụng màn hình và quảng cáo demo sẵn có làm màn hình điện thoại trình diễn trực tiếp, và thiết kế brochure song ngữ.',
-      deliverables: ['Thiết kế gian hàng 3 × 3 m', 'Màn hình demo điện thoại trực tiếp', 'Brochure song ngữ'],
-      challenge: 'MMA Vietnam kết hợp triển lãm với một trong những hội thảo công nghệ marketing hàng đầu cả nước. Giữa các phiên, khách đi qua một sảnh mà gian hàng nào cũng có màn hình. AWING có ngân sách thấp và chỉ vài giây khi khách đi ngang qua để giải thích một kênh Wi-Fi theo vị trí và vì sao nó quan trọng với họ.',
-      approach: 'Ngân sách nhỏ không cho phép thi công lớn, nên tôi làm với những gì AWING đã có: quảng cáo demo, màn hình, và mockup điện thoại từ brand guideline. Ghép lại thành một bức tường hình điện thoại cao hai mét bao quanh một màn hình dọc, chúng trở thành công cụ trực quan giải thích sản phẩm: khách thấy một quảng cáo AWING thật đang chạy trên điện thoại trước khi đọc bất kỳ chữ nào. Sản phẩm chính là kiến trúc của gian hàng, và gần như không phải làm mới thứ gì từ đầu.',
-      keyMessage: 'Quảng cáo của bạn, trên chiếc điện thoại trong tay họ, ngay tại nơi họ đang đứng.',
-      system: [
-        { t: 'Bức tường điện thoại', d: 'Chuẩn mockup trong guideline phóng lên kích thước người thật, nhìn rõ từ lối đi.' },
-        { t: 'Màn hình demo trực tiếp', d: 'Một màn hình sẵn có đặt vào trong chiếc điện thoại, chạy quảng cáo demo của AWING đúng như trên máy thật.' },
-        { t: 'Sàn và bệ màu đỏ', d: 'Màu thương hiệu trên mặt sàn để kéo khách từ lối đi vào gian hàng, với chi phí tối thiểu.' },
-        { t: 'Brochure', d: 'Tài liệu song ngữ gửi lại sau buổi gặp, có số liệu và mã QR cho những trao đổi tiếp theo.' }
-      ],
+      role: "",
+      deliverables: ["Lên ý tưởng và dựng phối cảnh 3D cho gian hàng 3 × 3 m tối ưu theo ngân sách thấp.", "Tận dụng màn hình và quảng cáo demo sẵn có để biến thành màn hình điện thoại trình diễn trực tiếp.", "Thiết kế brochure song ngữ (đính kèm số liệu và mã QR) để khách mang về sau buổi gặp."],
+      challenge: "Tại MMA Vietnam, giữa hàng loạt gian hàng đều rực sáng màn hình ở sảnh triển lãm, AWING phải giải bài toán khó với ngân sách thấp: chỉ có vài giây khi khách bước ngang qua để giúp họ hiểu ngay mô hình quảng cáo Wi-Fi theo vị trí và vì sao nó đáng chú ý.",
+      approach: "Thay vì cố gắng thi công hoành tráng ngoài khả năng, mình tận dụng tối đa những gì AWING đã có sẵn: quảng cáo demo, màn hình dọc và chuẩn mockup điện thoại từ brand guideline. Tất cả được ghép lại thành một bức tường hình điện thoại cao 2 mét, biến chính sản phẩm thành kiến trúc của gian hàng. Khách đi ngang qua thấy ngay một quảng cáo AWING đang chạy sống động trước khi kịp đọc bất kỳ dòng chữ nào, giúp truyền tải đúng thông điệp mà gần như không phải tốn chi phí làm mới từ đầu.",
+      keyMessage: "Quảng cáo của bạn, trên chiếc điện thoại trong tay họ, ngay tại nơi họ đang đứng.",
       galleryTitles: ['Gian hàng', 'Brochure']
     },
 

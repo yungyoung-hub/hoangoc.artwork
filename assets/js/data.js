@@ -332,17 +332,11 @@ window.PROFILE = {
       client: 'AWING at MMA Vietnam',
       year: '2025',
       tags: ['Booth', '3D', 'Brochure'],
-      role: 'Graphic Designer — low-budget booth concept and 3D, reuse of existing screens and demo ads as the live phone display, and the bilingual brochure.',
-      deliverables: ['3 × 3 m booth design', 'Live phone-screen demo', 'Bilingual brochure'],
-      challenge: 'MMA Vietnam combines an exhibition with one of the country’s leading marketing-technology conferences. Between sessions, visitors walk a hall where every booth has a screen. AWING had a low budget and a few seconds as people passed to explain a location-based Wi-Fi channel and why it matters to them.',
-      approach: 'A small budget ruled out a big build, so I worked with what AWING already had: its demo ads and screens, and the phone mockup from the brand guideline. Turned into a two-metre phone-shaped wall around a vertical screen, they became the visual tool that explains the product: visitors see a real AWING ad playing on a phone before they read a single word. The product is the architecture, and almost nothing had to be made from scratch.',
-      keyMessage: 'Your ad, on the phone in their hand, right where they are.',
-      system: [
-        { t: 'Phone wall', d: 'The guideline’s mockup standard at human scale, readable from the aisle.' },
-        { t: 'Live demo screen', d: 'An existing screen reused inside the phone, playing AWING’s demo ads exactly as they run on a handset.' },
-        { t: 'Red floor & plinth', d: 'Brand colour on the ground to pull people off the aisle and into the booth, at minimal cost.' },
-        { t: 'Brochure', d: 'Bilingual follow-up with numbers and QR codes for the conversation after the visit.' }
-      ],
+      role: "",
+      deliverables: ["Developed the concept and 3D visualization for a 3 × 3 m booth, optimized for a low budget.", "Reused existing screens and demo ads to create a live phone-screen display.", "Designed a bilingual brochure (with figures and QR codes) for visitors to take away after the conversation."],
+      challenge: "At MMA Vietnam, in an exhibition hall full of booths with glowing screens, AWING faced a hard problem on a low budget: only a few seconds as visitors walked past to make them instantly understand location-based Wi-Fi advertising and why it deserves attention.",
+      approach: "Rather than straining for a big build beyond our means, I made the most of what AWING already had: demo ads, a vertical screen and the phone mockup standard from the brand guideline. Together they became a two-metre phone-shaped wall, turning the product itself into the architecture of the booth. Visitors walking past see a real AWING ad playing before they read a single word, so the message lands with almost nothing made from scratch.",
+      keyMessage: "Your ad, on the phone in their hand, right where they are.",
       wall: [
         { type: 'screen', src: F(MMA, 'booth-live.mp4'), ratio: 4 / 3 },
         { type: 'frame', img: F(MMA, 'dab1ae7e-fccc-4126-b1cc-615acd45861c.png'), ratio: 1536 / 1024, size: 2.9 }
