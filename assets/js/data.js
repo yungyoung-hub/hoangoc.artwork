@@ -283,17 +283,11 @@ window.PROFILE = {
       client: 'Garnier · OMO',
       year: '2025 – 2026',
       tags: ['Interactive', 'Gamification', 'Mobile'],
-      role: 'Graphic Designer — user insight, game idea proposals, interaction flow and screen design; worked with AWING’s internal tech team on what the Wi-Fi format could deliver.',
-      deliverables: ['Insight & concept proposals', 'Garnier — swipe-to-clean mini-game', 'OMO — confidence quiz', 'Screen UI & interaction flow', 'Tech hand-off: assets, timing, file weight'],
-      challenge: 'Wi-Fi ads have a reputation problem: people want to get online, and an ad in the way feels like a toll. Garnier and OMO wanted more than a view. They wanted users to interact with the brand for a few seconds and leave with its promise in mind.',
-      keyMessage: 'Turn the brand promise into one gesture the user plays with their thumb.',
-      approach: 'People accept an ad that gives them something to do and resent one that only asks for attention, so each concept is a short game built on what the product actually promises. Garnier cleans, so the user swipes to clean a face. OMO is about confidence in the wash, so the user answers a quick quiz that ends on the brand’s answer. I proposed the ideas from the brand insight, designed the screens and flow, and worked with the internal tech team on screen count, animation and file weight so the game loaded fast on the login portal.',
-      system: [
-        { t: 'Insight', d: 'On the login page, people give a few seconds to an ad that is fun to touch.' },
-        { t: 'Idea', d: 'One gesture per brand that proves its promise: swipe to clean, choose with confidence.' },
-        { t: 'Flow', d: 'Hook, play, reveal, with the brand visible from frame one and a single call to action.' },
-        { t: 'Tech fit', d: 'Screens, animation and file weight agreed with the internal tech team to balance creative ambition with load speed.' }
-      ],
+      role: "",
+      deliverables: ["Analysed user insight and proposed game ideas that fit each brand promise.", "Designed the interaction flow and screen UI for the Garnier (swipe to clean) and OMO (confidence quiz) mini-games.", "Worked with AWING’s internal tech team to agree on the limits of the Wi-Fi format.", "Delivered a complete tech hand-off: assets, animation timing and optimized file weight."],
+      challenge: "Wi-Fi ads easily feel like a roadblock, a “toll booth” standing between people and the internet they just want to get on quickly. Garnier and OMO wanted to go beyond a passive view: they needed users to genuinely interact for a few seconds and remember the product’s core promise.",
+      keyMessage: "Turn the brand promise into one gesture the user plays with their thumb.",
+      approach: "Rather than just asking for attention, I turned each ad into a short mini-game that gives people something fun to do, built closely around what each brand actually does. For Garnier (cleansing), users swipe to clean a face; for OMO (confidence in the wash), users answer a quick quiz that leads to the brand’s answer.",
       wall: [
         { type: 'phone', src: F(IA, 'garnier.mp4'), fit: 'screen', size: 3.05 },
         { type: 'phone', src: F(IA, 'omo.mp4'), fit: 'screen', size: 3.05 }

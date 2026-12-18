@@ -228,17 +228,11 @@ window.VI = {
     'interactive-ads': {
       kicker: 'Mini-game rich media',
       tags: ['Tương tác', 'Gamification', 'Mobile'],
-      role: 'Graphic Designer, phụ trách insight người dùng, đề xuất ý tưởng game, luồng tương tác và thiết kế màn hình; làm việc với đội kỹ thuật nội bộ của AWING về những gì định dạng Wi-Fi làm được.',
-      deliverables: ['Insight và đề xuất ý tưởng', 'Garnier: mini-game vuốt để làm sạch', 'OMO: trắc nghiệm tự tin', 'UI màn hình và luồng tương tác', 'Bàn giao kỹ thuật: asset, thời gian, dung lượng file'],
-      challenge: 'Quảng cáo Wi-Fi có vấn đề về hình ảnh: người dùng muốn lên mạng, và một quảng cáo chắn đường giống như trạm thu phí. Garnier và OMO muốn nhiều hơn một lượt xem. Họ muốn người dùng tương tác với thương hiệu trong vài giây và nhớ được lời hứa của sản phẩm.',
-      keyMessage: 'Biến lời hứa thương hiệu thành một cử chỉ người dùng chơi bằng ngón tay cái.',
-      approach: 'Người dùng chấp nhận quảng cáo cho họ việc gì đó để làm, và khó chịu với quảng cáo chỉ đòi sự chú ý, nên mỗi ý tưởng là một game ngắn dựa trên đúng lời hứa của sản phẩm. Garnier làm sạch, nên người dùng vuốt để làm sạch khuôn mặt. OMO nói về sự tự tin khi giặt, nên người dùng trả lời một câu đố nhanh kết thúc bằng câu trả lời của thương hiệu. Tôi đề xuất ý tưởng từ insight thương hiệu, thiết kế màn hình và luồng, và làm việc với đội kỹ thuật nội bộ về số màn hình, chuyển động và dung lượng file để game tải nhanh trên trang đăng nhập.',
-      system: [
-        { t: 'Insight', d: 'Ở trang đăng nhập, người dùng sẵn sàng dành vài giây cho một quảng cáo vui để chạm.' },
-        { t: 'Ý tưởng', d: 'Mỗi thương hiệu một cử chỉ chứng minh lời hứa: vuốt để làm sạch, chọn một cách tự tin.' },
-        { t: 'Luồng', d: 'Thu hút, chơi, hé lộ, thương hiệu xuất hiện từ khung hình đầu và chỉ một lời kêu gọi hành động.' },
-        { t: 'Phù hợp kỹ thuật', d: 'Số màn hình, chuyển động và dung lượng file thống nhất với đội kỹ thuật nội bộ, cân bằng giữa tham vọng sáng tạo và tốc độ tải.' }
-      ],
+      role: "",
+      deliverables: ["Phân tích insight người dùng và đề xuất ý tưởng game phù hợp với lời hứa thương hiệu.", "Thiết kế luồng tương tác và UI màn hình cho mini-game Garnier (vuốt để làm sạch) và OMO (trắc nghiệm tự tin).", "Phối hợp cùng đội kỹ thuật nội bộ AWING để thống nhất giới hạn định dạng Wi-Fi.", "Bàn giao đầy đủ kỹ thuật: asset, thời gian chuyển động và tối ưu dung lượng file."],
+      challenge: "Quảng cáo Wi-Fi vốn dễ gây cảm giác bị chắn đường giống như một “trạm thu phí” khi người dùng chỉ muốn nhanh chóng lên mạng. Garnier và OMO muốn vượt qua giới hạn của một lượt xem thụ động: họ cần người dùng thực sự tương tác trong vài giây và ghi nhớ được lời hứa cốt lõi của sản phẩm.",
+      keyMessage: "Biến lời hứa thương hiệu thành một cử chỉ người dùng chơi bằng ngón tay cái.",
+      approach: "Thay vì chỉ đòi hỏi sự chú ý, mình biến mỗi quảng cáo thành một mini-game ngắn cho người dùng thứ gì đó vui để làm, bám sát đúng công năng của từng thương hiệu. Với Garnier (làm sạch), người dùng vuốt tay để làm sạch khuôn mặt; với OMO (tự tin khi giặt), người dùng chọn nhanh một câu đố dẫn đến câu trả lời từ nhãn hàng.",
       galleryTitles: ['Demo thực tế']
     },
 
