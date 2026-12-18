@@ -365,17 +365,11 @@ window.PROFILE = {
       client: 'CGV · Coca-Cola · Samsung · Vinhomes · Geely · Grab & more',
       year: '2022 – 2026',
       tags: ['Motion', 'Display', '30+ brands'],
-      role: 'Motion & Graphic Designer — storyboard, layout, animation and export for the Wi-Fi display format.',
-      deliverables: [motionFiles.length + ' motion display ads', 'Brand-safe export specs', 'Portal-ready variants'],
-      challenge: 'A Wi-Fi display ad gets about six seconds on a small screen, often with the sound off. In that window it has to land the brand, the offer and the action, for more than thirty brands that each arrive with their own guideline.',
-      approach: 'Each brand keeps its own look; what stays constant is the structure. I storyboard every ad in three beats, hook, product, call to action, and decide which one line the viewer must remember before animating anything. Motion is there to lead the eye to that line.',
-      keyMessage: 'Six seconds, sound off: the brand, the offer and the action still have to land.',
-      system: [
-        { t: 'Beat 1 — Hook', d: 'Brand on screen from the first frame, with movement that catches the eye.' },
-        { t: 'Beat 2 — Product & offer', d: 'The one line to remember, set large enough to read at arm’s length.' },
-        { t: 'Beat 3 — Action', d: 'A clear call to action held long enough to tap.' },
-        { t: 'Delivery', d: 'Exported to the portal’s size and weight limits, with variants for each placement.' }
-      ],
+      role: "",
+      deliverables: ["Storyboarded, laid out, animated and exported each ad to the Wi-Fi ad format standard.", "Produced motion display ads that follow each brand’s brief and identity.", "Optimized sizes and file weight limits and delivered complete versions ready for the demo page."],
+      challenge: "A Wi-Fi display ad gets only about 6 seconds on a small screen, usually with the sound completely off. In that very short window, each ad still has to deliver the brand name, the offer and the call to action in full, for more than 30 brands, each with its own guidelines.",
+      approach: "Each brand keeps its own identity, while I lock the underlying structure firmly in place. I storyboard in 3 clear beats (hook, product, action) and settle on the one thing the viewer must remember before starting to animate. Motion is not there to show off; it leads the viewer’s eye straight to the point.",
+      keyMessage: "Six seconds, sound off: the brand, the offer and the action still have to reach the viewer.",
       wall: [
         { type: 'phone', src: F(MOT, 'Sprite.mp4'), fit: 'portal', ratio: 600 / 860 },
         { type: 'phone', src: F(MOT, 'Coke_Bàn ăn vượt thời gian.mp4'), fit: 'portal', ratio: 600 / 860 }

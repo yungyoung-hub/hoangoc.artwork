@@ -265,17 +265,11 @@ window.VI = {
       kicker: 'Motion design · Quảng cáo hiển thị',
       client: 'CGV · Coca-Cola · Samsung · Vinhomes · Geely · Grab và nhiều thương hiệu khác',
       tags: ['Motion', 'Quảng cáo hiển thị', 'Hơn 30 thương hiệu'],
-      role: 'Motion và Graphic Designer: storyboard, bố cục, chuyển động và xuất file cho định dạng quảng cáo Wi-Fi.',
-      deliverables: ['{n} quảng cáo hiển thị động', 'Thông số xuất file an toàn cho thương hiệu', 'Các phiên bản sẵn sàng cho trang đăng nhập'],
-      challenge: 'Một quảng cáo hiển thị trên Wi-Fi có khoảng sáu giây trên màn hình nhỏ, thường là không có âm thanh. Trong khoảng đó nó phải truyền tải được thương hiệu, ưu đãi và hành động, cho hơn ba mươi thương hiệu, mỗi bên đến với guideline riêng.',
-      approach: 'Mỗi thương hiệu giữ diện mạo riêng; thứ cố định là cấu trúc. Tôi lên storyboard cho mọi quảng cáo theo ba nhịp: thu hút, sản phẩm, kêu gọi hành động, và chọn ra một câu duy nhất người xem phải nhớ trước khi làm chuyển động. Chuyển động có mặt để dẫn mắt người xem tới câu đó.',
-      keyMessage: 'Sáu giây, không âm thanh: thương hiệu, ưu đãi và hành động vẫn phải đến được với người xem.',
-      system: [
-        { t: 'Nhịp 1: Thu hút', d: 'Thương hiệu có mặt từ khung hình đầu, với chuyển động bắt mắt.' },
-        { t: 'Nhịp 2: Sản phẩm và ưu đãi', d: 'Câu duy nhất cần nhớ, đặt đủ lớn để đọc được khi cầm máy.' },
-        { t: 'Nhịp 3: Hành động', d: 'Lời kêu gọi hành động rõ ràng, giữ đủ lâu để kịp chạm.' },
-        { t: 'Bàn giao', d: 'Xuất đúng kích thước và giới hạn dung lượng của trang đăng nhập, kèm phiên bản cho từng vị trí.' }
-      ],
+      role: "",
+      deliverables: ["Lên storyboard, căn chỉnh bố cục, làm chuyển động và xuất file đúng chuẩn định dạng quảng cáo Wi-Fi.", "Thực hiện quảng cáo hiển thị động bám sát brief và nhận diện của từng thương hiệu.", "Tối ưu kích thước, giới hạn dung lượng và bàn giao đầy đủ phiên bản sẵn sàng đưa lên trang demo."],
+      challenge: "Quảng cáo hiển thị trên Wi-Fi chỉ có khoảng 6 giây trên màn hình nhỏ, thường là tắt tiếng hoàn toàn. Trong khoảng thời gian rất ngắn đó, mỗi mẫu vẫn phải kịp gửi trọn tên thương hiệu, ưu đãi và lời kêu gọi hành động cho hơn 30 nhãn hàng, mỗi bên lại có bộ quy chuẩn riêng.",
+      approach: "Mỗi thương hiệu giữ nguyên bản sắc riêng, còn phần khung xương thì mình khóa chặt. Mình dựng storyboard theo 3 nhịp rõ ràng (thu hút, sản phẩm, hành động) và chốt đúng một ý người xem cần nhớ trước khi bắt tay vào animate. Chuyển động lúc này không để phô diễn, mà đóng vai trò dẫn mắt người xem đi thẳng vào trọng tâm.",
+      keyMessage: "Sáu giây, không âm thanh: thương hiệu, ưu đãi và hành động vẫn phải chạm được tới người xem.",
       galleryTitles: ['Trên điện thoại', 'Tất cả quảng cáo động']
     },
 
