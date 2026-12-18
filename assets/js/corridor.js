@@ -652,20 +652,40 @@
 
   /* ================= Video control ================= */
   let activeStation = -2;
+  // A room plays at most MAXV videos (the ones nearest the viewer; the rest keep their poster),
+  // and they start one after another, so a room full of motion ads (the tunnel) does not freeze.
+  const MAXV = 8, _wp = new T.Vector3();
+  let startQ = [], startTimer = 0;
   function syncVideos() {
     const want = tween ? Math.round(nearestStation()) : cur;
     if (want === activeStation) return;
     activeStation = want;
     const keep = new Set();
-    [want, cur].forEach(st => (stationGroups[st] || []).forEach(g => g.traverse(o => { if (o.material && o.material.userData && o.material.userData.video) keep.add(o.material); })));
-    pieceMats.forEach(m => {
-      const e = m.userData.video; if (!e) return;
-      if (keep.has(m)) {
-        if (!e.el.getAttribute('src')) { e.el.src = e.el.dataset.src; e.el.preload = 'auto'; }
-        if (e.el.paused) e.el.play().then(() => { m.map = e.tex; m.needsUpdate = true; }).catch(() => {});
-        else { m.map = e.tex; }
-      } else if (!e.el.paused) e.el.pause();
+    [want, cur].forEach(st => {
+      const found = [];
+      (stationGroups[st] || []).forEach(g => g.traverse(o => { if (o.material && o.material.userData && o.material.userData.video) found.push(o); }));
+      const eye = frame(camS[st]).P;
+      found.map(o => ({ o, d: o.getWorldPosition(_wp).distanceToSquared(eye) }))
+        .sort((a, b) => a.d - b.d).slice(0, MAXV).forEach(x => keep.add(x.o.material));
     });
+    pieceMats.forEach(m => {
+      const e = m.userData.video;
+      if (e && !keep.has(m) && !e.el.paused) e.el.pause();
+    });
+    startQ = [...keep];
+    if (!startTimer) startNext();
+  }
+  function startNext() {
+    startTimer = 0;
+    let m;
+    while ((m = startQ.shift())) {
+      const e = m.userData.video;
+      if (!e.el.paused) { m.map = e.tex; continue; }
+      if (!e.el.getAttribute('src')) { e.el.src = e.el.dataset.src; e.el.preload = 'auto'; }
+      e.el.play().then(() => { m.map = e.tex; m.needsUpdate = true; }).catch(() => {});
+      startTimer = setTimeout(startNext, 160);
+      return;
+    }
   }
   function nearestStation() {
     let best = 0, d = Infinity;
